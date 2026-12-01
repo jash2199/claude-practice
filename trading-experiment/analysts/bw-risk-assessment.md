@@ -1,163 +1,147 @@
 # BW Risk Assessment
 
-**Report date: 2026-12-01 (Tuesday, regular session), ~09:42 ET** (verified via `TZ=America/New_York date`; persona file re-read fresh this run — no edits by Jash since last cycle, mandate/format/stance unchanged). Live Robinhood `get_portfolio` / `get_equity_positions` / `get_equity_quotes` on account 424593861, pulled this run (~09:41 ET quotes). First BW read of the day.
+**Report date: 2026-12-01 (Tuesday, regular session), ~13:42 ET** (verified via `TZ=America/New_York date`; persona file re-read fresh this run — no edits by Jash since last cycle, mandate/format/stance unchanged). Live Robinhood `get_portfolio` / `get_equity_positions` / `get_equity_quotes` on account 424593861, pulled this run (~13:41 ET quotes). Seventh BW-adjacent read of the day (prior reports 08:38–13:43 ET).
 
 ## Overall Portfolio Risk Grade: **D** (held, not upgraded)
 
 ## Single biggest risk right now
 
-**The NVDA governance-testimony cluster is no longer a forecast — it is happening right now, with zero outcome reported yet and zero hedge in this book.** Huang's closed-door House committee session (Foreign Affairs, Intelligence, China select committees) is underway today; GC Tim Teter's closed-door session follows tomorrow (12/2); Huang's own public Senate Banking appearance lands this week too (sources split 12/3 vs. 12/4 — not decision-relevant, both are imminent). A dedicated fresh WebSearch this run found no reporting on today's session outcome — expected, given the closed-door format, but it means this book is holding its single largest idiosyncratic risk through a live, unresolved event with literally no information edge. **Correcting the record, plainly, per this desk's own mandate:** my prior report (11/30 ~13:43 ET) asserted Huang "resigned 11/12... board has no plans to reinstate him," sourced to a stale 11/18 quote. That was wrong, and I should have caught it before publishing — Jensen Huang was reinstated as President/CEO/board director on 2026-11-23 (Nvidia's own board statement, independently corroborated across CBS, NPR, NBC, and AP, and re-confirmed again by the trader's own 12/1 ~08:38 ET search), and he is testifying this week as sitting CEO, not a former one. The team caught and corrected this within the same day (MS, GS, and BR's 11/30-12/1 reports all flagged it); I am correcting it here directly rather than letting a desk built on radical transparency carry its own sourcing error forward uncorrected. The underlying risk assessment is **not materially softened by the correction** — a reinstated CEO still mid-investigation, still carrying a +140bp-calibrated (now stale) governance WACC premium in MS's model, testifying before three separate congressional venues in one week with the board's independent Wachtell Lipton probe still open, is a live, un-hedged, single-name event risk regardless of which version of the leadership-status story is true. **Grade held at D.** No mechanical gate has fired — NVDA is actually green pre-open-to-now (+2.36% vs. Monday's close) — but "the tape is calm" during a session this book cannot see into is not evidence the risk has receded, it's an absence of information.
+**NVDA's closed-door House testimony (the Megaspeed/China-espionage briefing before the Foreign Affairs/Intelligence/China select committees, running 12/1–12/3) has an unknown outcome, and that uncertainty sits directly on top of this book's largest holding.** This desk's own fresh WebSearch this run found reporting only on the lead-up (Huang agreeing to testify, the scope of the ask) — nothing dated 12/1 or later on what was actually said or found behind closed doors, consistent with the format. That is a genuine, live, unresolved tail risk, not a historical one: the board's own investigation (per BR's framing) remains open regardless of Huang's 11/23 reinstatement, and a closed-door session can still leak or get characterized adversely by a committee member after the fact. Second-closest concern: OMCL's cushion to MS's $33.00 bear-case floor narrowed again intraday to **3.38%** (from 4.48% at 12:36 ET and 3.64% at 13:36 ET) — a new session low, still with no sourced structural cause.
 
----
+## Live portfolio snapshot (ground truth, Robinhood, ~13:41 ET)
 
-## Portfolio snapshot (ground truth, this run)
+`get_portfolio`: total_value **$97.946944725** (cash $56.10 + equity $41.846944725). Pool (the $50 trading book + accumulated P&L) ≈ **$47.946944725**, a **-$2.053055275 (-4.11%) accumulated loss** vs. the $50 base. Deployable cash (cash minus the $50 reserve) = **$6.10, 12.72% of pool** — just under BR's ~14% cash target, as flagged last report.
 
-`get_portfolio`: total_value **$98.043496485** = cash $56.10 + equity $41.943496485. Trading pool (= total − $50 off-limits reserve) = **$48.043496485**, a **-$1.956503515 / -3.913%** accumulated loss against the $50 base. Deployable cash $6.10 (**12.70% of pool**).
+| Symbol | Qty | Avg cost | Live price | Mkt value | % of equity | % of pool |
+|---|---|---|---|---|---|---|
+| VTI | 0.036690 | $370.40 | $363.97 | $13.356 | 31.93% | 27.85% |
+| VXUS | 0.154525 | $84.13 | $80.625 | $12.459 | 29.79% | 25.98% |
+| XLE | 0.086775 | $57.62 | $63.115 | $5.477 | 13.09% | 11.42% |
+| NVDA | 0.024826 | $201.40 | $155.69 | $3.865 | 9.24% | 8.06% |
+| OMCL | 0.106405 | $46.99 | $34.115 | $3.630 | 8.68% | 7.57% |
+| GEHC | 0.036393 | $68.69 | $84.14 | $3.062 | 7.32% | 6.39% |
+| **Cash (deployable)** | — | — | — | $6.10 | — | 12.72% |
 
-| Symbol | Qty | Avg Cost | Last Px (~09:41 ET) | Mkt Value | Cost Basis | Unrealized P&L | % of Equity | % of Pool |
-|---|---|---|---|---|---|---|---|---|
-| NVDA | 0.024826 | $201.40 | $156.155 | $3.877 | $5.00 | -$1.123 / -22.47% | 9.24% | 8.07% |
-| VTI | 0.036690 | $370.40 | $362.705 | $13.308 | $13.59 | -$0.282 / -2.08% | 31.72% | 27.71% |
-| VXUS | 0.154525 | $84.13 | $80.590 | $12.453 | $13.00 | -$0.547 / -4.21% | 29.69% | 25.93% |
-| OMCL | 0.106405 | $46.99 | $35.370 | $3.760 | $5.00 | -$1.240 / -24.73% | 8.97% | 7.83% |
-| XLE | 0.086775 | $57.62 | $63.400 | $5.502 | $5.00 | +$0.502 / +10.03% | 13.12% | 11.45% |
-| GEHC | 0.036393 | $68.69 | $83.640 | $3.044 | $2.50 | +$0.544 / +21.76% | 7.26% | 6.34% |
+## Heat map summary
 
-Mechanical gates checked live this run, all clean:
-- **GEHC drift-trim trigger (BR's 7.5%-of-pool line): 6.34% of pool, ~1.16pp away, not fired** — still the single closest live gate on the book, essentially unchanged from the last several reads.
-- NVDA drift-trim trigger (BR's 10.5%-of-pool line): 8.07% of pool, ~2.43pp away, not fired.
-- NVDA+OMCL combined concentration: **~18.21% of equity** (25% hard trigger, ~6.79pp buffer; 20% soft line, ~1.79pp buffer) — clean on both.
-- OMCL DCA gate (rule 18, needs +$2.50 accumulated pool profit): pool is **-$1.957**, ~$4.46 away — deeply unfired.
-- OMCL's MS-recalibrated $33.00 bear floor: last $35.37 is **+7.18%** above it.
-- GEHC's $62 revisit line: last $83.64 is **+34.9%** above it — no issue.
-- Rule 6a rate-shock pause: last confirmed 10-year Treasury print still **5.051% (11/19)**, now **12 days stale** — this run's own fresh search again found nothing newer and independently dated. vs. the 4.75% reopening threshold, **~30bp buffer, pause still in effect.**
-
----
-
-## Risk Heat Map Summary
-
-| Risk factor | Level | Trend vs. last read (11/30 ~13:43 ET) |
-|---|:---:|---|
-| Single-name event/governance risk (NVDA) | 🔴 **Severe** | **Live now, not just imminent** — today's closed-door House session is underway, no outcome yet; this desk's own prior leadership-status error is corrected above |
-| Look-through AI/semis/tech concentration (~23-24% of equity) | 🔴 **Severe** | Unchanged — no hedge built, no trim executed |
-| Sector concentration (ex-tech look-through) | 🟡 **Moderate** | Unchanged |
-| Geographic / currency (VXUS unhedged FX) | 🟡 **Moderate** | Unchanged |
-| Interest rate sensitivity (book-wide) | 🟡 **Moderate-High** | Unchanged — rule 6a pause still in force, data now 12 days stale |
-| Recession/drawdown tail risk | 🟠 **High** | Unchanged — modeled ~-28% to -32% pool-basis in a genuine recession |
-| Liquidity risk (OMCL specifically) | 🟡 **Moderate** | Unchanged — thin-spread small-cap |
-| Single-stock concentration (NVDA+OMCL combined) | 🟢 **Low-Moderate** | Clean vs. both triggers, ~1.8pp/~6.8pp buffers |
-| Hedging coverage | 🔴 **Severe gap** | Unchanged — standing defensive-sleeve ask still unbuilt, now live through the testimony cluster with no hedge in place |
-| Cash buffer adequacy | 🟢 **Low** | 12.70% of pool, just under BR's ~14% target — minor, not urgent |
-
----
+| Risk category | NVDA | VTI | VXUS | OMCL | XLE | GEHC | Portfolio-level |
+|---|---|---|---|---|---|---|---|
+| Correlation/factor crowding | 🔴 High | 🟠 Mod-High | 🟡 Moderate | 🟢 Low | 🟢 Low | 🟡 Moderate | 🟠 **Moderate-High** |
+| Sector concentration | 🔴 High (AI/semis) | 🟠 Mod (look-through AI/tech) | 🟢 Low | 🟡 Moderate (HC-IT) | 🟡 Moderate (energy) | 🟡 Moderate (med-tech) | 🟠 **Moderate-High** |
+| Geographic/currency | 🟡 Mod (China policy) | 🟡 Moderate | 🔴 High (FX, ex-US) | 🟢 Low | 🟢 Low | 🟡 Moderate (global rev.) | 🟡 **Moderate** |
+| Interest-rate sensitivity | 🔴 High | 🟠 Mod-High | 🟡 Moderate | 🟡 Moderate | 🟢 Low-Mod | 🟡 Mod (levered) | 🟠 **Moderate-High** |
+| Liquidity risk | 🟢 Low | 🟢 Low | 🟢 Low | 🟡 Moderate | 🟢 Low | 🟢 Low-Mod | 🟢 **Low** (position sizes trivial) |
+| Single-name/structural risk | 🔴 High (live governance event) | 🟢 Low | 🟢 Low | 🟠 Mod-High (bear-floor, no catalyst) | 🟢 Low | 🟡 Moderate (trigger ~1.1pp away) | 🟠 **Moderate-High** |
 
 ## 1. Correlation analysis between holdings
 
-- **NVDA ↔ VTI: high positive correlation, unchanged.** VTI (31.72% of equity) is cap-weighted and Mag-7/semis-heavy; it will not decouple from an adverse NVDA headline this week.
-- **NVDA ↔ VXUS: moderate positive correlation.** Weaker than VTI but real, especially on broad risk-on/risk-off days like today's (both up together on no NVDA-specific catalyst).
-- **NVDA ↔ OMCL/GEHC/XLE: this book's one genuine diversification win — real, but conditional, not structural.** It shows up on NVDA-specific stress days, not on every day; today's broad rally lifted everything together, which tells us nothing about how the cluster behaves if Thursday's/Friday's testimony actually goes badly.
-- **OMCL ↔ GEHC: low-to-moderate correlation.** Idiosyncratic single-name drivers dominate over any shared healthcare-sector move.
-- **XLE ↔ everything else: low correlation, occasionally negative, structurally the book's cleanest hedge-like asset** — though today's unexplained +2.40% pop (no dated catalyst found despite a fresh search, flagged by the trader's own 09:37 ET run note) is itself a reminder that an unexplained favorable move is not confirmation of anything, just a fact to log.
-- **Practical read, unchanged: a 2-cluster book** — a large, correlated "growth/rate-sensitive" cluster (NVDA, VTI, VXUS) at roughly 68-69% of equity, vs. a smaller idiosyncratic cluster (XLE, OMCL, GEHC) at the rest. **This week's testimony cluster is the live test**: if NVDA sells off hard on a headline, VTI/VXUS get dragged with it even though neither is NVDA-specific risk, and nothing in this book currently offsets that.
+- **NVDA ↔ VTI/VXUS: structurally high and rising.** NVDA is both a direct 9.24%-of-equity position and an indirect look-through exposure inside VTI's (and to a lesser extent VXUS's) mega-cap-tech weighting. A chip/AI-capex scare hits both the direct line and part of the "diversified" core sleeve simultaneously — this book's own 11/24 AI/semis selloff proved the direct side of this (NVDA fell with AMD/ADI/ALAB/SNDK/MU) while VTI/VXUS absorbed a smaller, correlated drag.
+- **OMCL ↔ GEHC: low-to-moderate, not redundant.** Both are "healthcare," but OMCL is hospital-pharmacy software (recurring-revenue, bookings-cycle risk) and GEHC is medical imaging/diagnostics equipment (capex-cycle, global-revenue, leveraged-balance-sheet risk). Different drivers; genuine diversification within the sleeve, not a disguised single bet.
+- **XLE ↔ everything else: the one real diversifier, now validated twice.** XLE's oil/energy factor has decoupled cleanly from the AI/semis complex on 11/24 and again this week (+2.40% unexplained pop 12/1 while NVDA cooled), and GS/MS have both confirmed this is a genuine regime-dependent decoupling, not a permanent hedge (rule 9's caveat still applies — a multi-factor risk-off event can still hit all six at once).
+- **VXUS ↔ VTI: moderate-to-high in risk-off, lower in calm markets.** International equities provide real diversification day-to-day but historically converge toward unity with US equities during genuine systemic stress — don't count on VXUS as ballast in the tail scenario that matters most.
+- **Net read: five of six holdings (NVDA, VTI, VXUS, OMCL via general-equity-beta, GEHC) share meaningful equity-market-beta correlation; only XLE is a true factor diversifier at the moment**, and even that is regime-dependent.
 
-## 2. Sector concentration risk, with percentage breakdown (% of equity)
+## 2. Sector concentration risk
 
-| Sector / look-through bucket | % of Equity | Notes |
+- **AI/semiconductors (direct + look-through): the single largest sector bet in this book, not any one position.** NVDA alone is 9.24% of equity, but VTI's and VXUS's own mega-cap-tech weightings push the real look-through AI/semis exposure meaningfully higher — GS's own 10/16 sector analysis put this at roughly 23% of pool once VTI/VXUS look-through was counted; NVDA's price decline since then pulls the direct leg down, but the look-through leg (unpriced by this desk independently this run) has not shrunk proportionally. **This remains underweighted in every informal discussion of "NVDA risk," which keeps framing it as a single-stock problem when it is a sector-concentration problem.**
+- **Healthcare (OMCL + GEHC): 13.96% of pool combined**, split across software (7.57%) and equipment (6.39%) — a real but secondary concentration, with OMCL carrying nearly all of the near-term structural-break risk in the sleeve right now.
+- **Energy (XLE): 11.42% of pool**, single-factor commodity exposure (oil/gas), unhedged.
+- **Broad/core (VTI + VXUS): 53.83% of pool** — nominally diversified, but per the point above, a material slice of VTI specifically re-concentrates back into the same AI/mega-cap-tech factor as NVDA.
+- **Cash: 12.72% of pool**, the only true sector-neutral holding.
+
+## 3. Geographic exposure and currency risk
+
+- **VXUS (25.98% of pool) carries the book's only direct, material non-USD currency translation risk** — a basket of EUR, JPY, GBP, and EM-currency exposure via its ex-US holdings. A USD rally (typical in a global risk-off episode) would be a direct drag on VXUS returns in dollar terms, on top of any local-market equity decline.
+- **GEHC has meaningful international revenue** (global medical-equipment sales) despite being a US-listed, USD-reporting stock — an indirect FX-translation risk embedded in its earnings that a US-only risk read would miss.
+- **NVDA's geographic risk is policy, not currency**: China/export-control exposure (Huawei-capability concerns raised with lawmakers per this week's own reporting, plus the ongoing testimony) is a genuine geopolitical risk factor distinct from, and arguably larger than, ordinary FX translation.
+- **VTI, OMCL, XLE: predominantly USD-denominated, domestic-revenue-weighted** (VTI's mega-caps have global revenue too, but reported and mostly hedged in USD terms at the index level).
+- **Net: roughly a quarter of the pool (VXUS) has direct currency risk, plus two more positions (GEHC, and NVDA via policy rather than FX) carry meaningful indirect international exposure** — this is a book with real, underappreciated geographic risk for its size.
+
+## 4. Interest-rate sensitivity by position
+
+| Position | Sensitivity | Why |
 |---|---|---|
-| Technology / Semiconductors (NVDA direct) | 9.24% | Single idiosyncratic name, largest unrealized % loss on the book, and the name with a live, unresolved catalyst right now |
-| Technology look-through (embedded in VTI + VXUS) | ~14-15% (est.) | Cap-weighted index tech/semis weighting, not visible on the position list; estimate unchanged, no fresh index-composition pull this run |
-| **Total AI/semis/tech look-through exposure** | **~23-24%** | **The book's real concentration number — nearly 1-in-4 dollars of equity is wired to this one factor, mid-testimony-cluster** |
-| Broad US equity (VTI, ex-tech look-through) | ~17% | Diversified within the US market |
-| Broad ex-US equity (VXUS, ex-tech look-through) | ~15% | Diversified internationally, adds currency risk (see §3) |
-| Healthcare (OMCL + GEHC combined) | 16.23% | Two different healthcare sub-sectors, moderate-correlation, both idiosyncratic single names |
-| Energy (XLE) | 13.12% | Diversified 24-holding basket, exempt from single-name veto per standing rule; today's +2.40% pop unexplained |
+| NVDA | **High** | Long-duration growth/AI-capex story; MS's own DCF is WACC-sensitive and the rate-shock trigger (rule 6a) was written specifically to gate further growth adds here. |
+| VTI | **Moderate-High** | Broad index but mega-cap/growth-tilted; moves with the same discount-rate sensitivity as NVDA, diluted. |
+| VXUS | **Moderate** | Diversifying rate regime (ECB/BOJ/EM central banks don't move in lockstep with the Fed), but still equity-duration exposed. |
+| OMCL | **Moderate** | Healthcare-software multiple compresses with rates like any growth-tilted small/mid-cap; balance-sheet debt-service exposure is secondary. |
+| GEHC | **Moderate** | Med-tech capex is sensitive to hospital-system cost of capital, and GEHC itself carries ~$8B net debt (per MS's 10-Q-sourced figure) — a higher-than-average interest-expense sensitivity for this book. |
+| XLE | **Low-Moderate** | Energy demand/oil price is the dominant driver, not discount rates; capex-heavy E&P balance sheets have some rate sensitivity but it's second-order here. |
+| Cash | **Inverse (benefit)** | The only position that gets *better*, not worse, as rates rise — the book's one natural (small) rate hedge. |
 
-**Flag, unchanged: the position-list view undercounts tech/AI concentration by roughly 2.5x.** No mechanical trigger on this book watches the look-through number — only direct NVDA weight and NVDA+OMCL combined weight are gated, and both are clean while the real exposure that would actually take the hit from a bad testimony outcome sits unmonitored at ~23-24%.
+**Standing regime flag:** rule 6a's trigger (10Y sustained above ~4.75% or 30Y above ~5.25% on two consecutive closes) has already fired once this cycle; the last confirmed reading on file is 5.051% (11/19) — still elevated, still the active regime, and this desk's own fresh search today again hit the team's chronic same-day dateline wall on a current 10Y print, so treat the rate backdrop as "last confirmed elevated, not reverted" rather than resolved.
 
-## 3. Geographic exposure and currency risk factors
+## 5. Recession stress test
 
-- **US-domiciled/listed: NVDA, OMCL, XLE, GEHC, VTI — ~91% of equity on a listing basis.** NVDA specifically continues to carry the open China-ties/export-policy thread that is a direct input to this week's testimony, not a diversifier.
-- **VXUS: 29.69% of equity, 100% foreign-market exposure (developed + EM), fully unhedged currency risk.** The book's only deliberate currency diversifier, and it tends to move with, not against, the US-cluster's risk-on/risk-off days (today: both up together again).
-- **No direct emerging-market, commodity-currency, or hedged-FX instrument held.** Unchanged.
+Using sector-typical peak-to-trough drawdown ranges for a garden-variety recession (not a 2008/2020-style extreme), weighted by current pool share:
 
-## 4. Interest rate sensitivity for each position
-
-| Symbol | Rate sensitivity | Why |
-|---|---|---|
-| NVDA | **High** | Long-duration growth DCF; MS's own model has repeatedly swung NVDA between undervalued/overvalued purely on WACC/risk-free-rate and price inputs — flipped to essentially fair value (-0.8%) this morning purely on the pre-market pop, zero fundamentals change |
-| OMCL | **High** | Small-cap growth-ish healthcare IT; same WACC-sensitivity profile as NVDA |
-| GEHC | **Moderate-High** | Mid/large-cap medtech with a real growth premium; MS's unchanged base case ($75.0) implies -9.9% overvaluation at today's price |
-| VTI | **Moderate** | Broad index, but cap-weighted toward the same rate-sensitive mega-cap growth names that drive NVDA's own sensitivity |
-| VXUS | **Moderate** | Lower US-growth weighting reduces sensitivity somewhat, global rate co-movement limits the offset |
-| XLE | **Low** | Cash-generative energy; historically the least rate-sensitive name in the book |
-
-**Aggregate read, unchanged: roughly 85%+ of equity sits in names with moderate-to-high rate sensitivity.** Rule 6a's pause remains correctly in force; its underlying data point (5.051%, 11/19) is now **12 days stale** heading into the 12/8-9 FOMC — a process gap this desk has flagged for multiple consecutive cycles, now reinforced by BR's own finding that December-hike odds have firmed to ~87.5% (the wrong direction for a near-term reopening of rule 6a).
-
-## 5. Recession stress test — estimated drawdown
-
-| Symbol | % of Pool | Assumed recession drawdown | Contribution to pool drawdown |
+| Position | Pool wt. | Stress drawdown est. | Weighted drag |
 |---|---|---|---|
-| NVDA | 8.07% | -50% to -60% | -4.4pp |
-| VTI | 27.71% | -25% to -35% | -8.3pp |
-| VXUS | 25.93% | -25% to -35% (+ currency drag) | -7.8pp |
-| OMCL | 7.83% | -30% to -45% | -3.0pp |
-| XLE | 11.45% | -35% to -45% (demand destruction) | -4.6pp |
-| GEHC | 6.34% | -20% to -30% (more defensive) | -1.6pp |
-| Cash | 12.70% | 0% | 0pp |
+| NVDA | 8.06% | -45% to -55% (cyclical semis/AI-capex) | ≈ -4.0pp |
+| VTI | 27.85% | -30% to -35% (broad market) | ≈ -8.9pp |
+| VXUS | 25.98% | -25% to -35% (ex-US + USD-strength drag) | ≈ -7.8pp |
+| OMCL | 7.57% | -35% to -45% (small/mid-cap HC-software) | ≈ -3.0pp |
+| XLE | 11.42% | -35% to -45% (demand-destruction on oil) | ≈ -4.6pp |
+| GEHC | 6.39% | -25% to -35% (more defensive, but levered) | ≈ -1.9pp |
+| Cash | 12.72% | 0% | 0 |
 
-**Estimated pool-basis drawdown in a genuine recession scenario: roughly -28% to -32%, on top of the -3.91% already accumulated.** That would bring the pool to roughly the **~$33-35 range** from today's $48.04 — unchanged in magnitude from every prior cycle's read. This is a model estimate (Claude's own analysis built on historical analogues, not a sourced third-party stress model) and should be read as directional, not precise. This is a *macro* recession scenario — it does not model the narrower, faster, NVDA-specific governance-shock scenario in §8, which could hit harder and faster on this book's single most exposed name without needing a broad recession at all, and which is the live risk this week, not the recession scenario.
+**Blended estimate: roughly -30% pool-level drawdown in an ordinary recession**, with the 12.72% cash buffer providing modest, not material, cushioning. **In a true systemic/correlated crash — where XLE's and VXUS's diversification benefit partially fails, per rule 9's own caveat — this desk would widen that to -35% to -40%.** This book has never experienced a real recession-grade drawdown; the -8.2% worst single-day pool reading (11/25, AI/semis selloff) is the closest live analog so far, and it recovered within days.
 
-## 6. Liquidity risk rating, per holding
+## 6. Liquidity risk by holding
 
-| Symbol | Liquidity rating | Why |
+| Position | Liquidity rating | Note |
 |---|---|---|
-| NVDA | **Low risk** | Mega-cap, among the most liquid single names on the market in normal sessions — though testimony-week volume/volatility could temporarily widen spreads intraday on a headline |
-| VTI | **Low risk** | Massive, highly liquid broad-market ETF |
-| VXUS | **Low risk** | Large, liquid international ETF |
-| XLE | **Low risk** | Large, liquid 24-holding sector ETF |
-| GEHC | **Low-Moderate risk** | Large-cap medtech, generally liquid, but a step down from the mega-caps/ETFs above |
-| OMCL | **Moderate-High risk** | Small-cap (~$1-2B); this book has repeatedly logged wide bid/ask spreads on OMCL in thin sessions — the one name where a forced exit in a stress scenario could realistically suffer real slippage |
+| NVDA | **Low risk** | Mega-cap, among the most heavily traded names globally. |
+| VTI | **Low risk** | Massive-AUM core ETF. |
+| VXUS | **Low-Moderate** | Large-AUM ETF, but underlying foreign-market trading hours/liquidity vary. |
+| XLE | **Low risk** | Large, liquid sector ETF. |
+| GEHC | **Low-Moderate** | Large-cap but below mega-cap average daily volume. |
+| OMCL | **Moderate** | Mid-cap, the thinnest name in the book; this book has directly observed gap-risk here (the 7/30 and recent earnings-adjacent drops), which is the liquidity risk that actually matters at this size — spread/gap drag, not execution capacity. |
 
-Live spreads this run (~09:41 ET): NVDA $156.14/$156.18 (tight), VTI/VXUS/XLE/GEHC all tight regular-session spreads, OMCL $35.29/$35.71 (~1.2% — a touch wider than midday reads, not alarming this early in the session, worth re-checking later). No liquidity-rating changes.
+At the book's actual position sizes ($3–13 per holding), market-impact/execution liquidity risk is immaterial — nobody is moving these tickers. The real liquidity risk this small is **gap risk around news**, and OMCL is the one name where that has repeatedly bitten.
 
-## 7. Single stock risk and position sizing recommendations
+## 7. Single-stock risk and position-sizing recommendations
 
-- **NVDA (9.24% equity / 8.07% pool):** below both its own 10.5% drift trigger and the 25%/20% combined-concentration lines — a weight conclusion, not a safety conclusion. **This is a reinstated sitting CEO testifying before Congress this week about an unresolved national-security-adjacent probe, with the board's own independent counsel review still open** — that is the live fact, correcting my own 11/30 error. **Recommendation: hold current sizing, do not add** (rule 20/6a already block this regardless); do not treat the calm green tape as evidence the event risk has receded — it's simply evidence nothing bad has leaked yet from a closed-door room.
-- **OMCL (8.97% equity / 7.83% pool):** still the book's co-worst performer (-24.73% unrealized, essentially tied with NVDA), cushion to MS's $33.00 floor at +7.18%. Small-cap, real liquidity risk (§6). **Recommendation: no add** (DCA gate deeply unfired); size remains appropriately contained.
-- **GEHC (7.26% equity / 6.34% pool):** the book's best-performing satellite (+21.76%), and still the single closest live mechanical gate on the entire book at ~1.16pp from BR's 7.5%-of-pool trim trigger. **Recommendation: no action needed yet, honor the trim mechanically the moment it fires** — proceeds should route to the still-unbuilt defensive sleeve and cash, not back into the already-concentrated growth cluster (see §9).
-- **XLE (13.12% equity / 11.45% pool):** diversified basket, today's +2.40% pop has no sourced catalyst per this run's own fresh search — logged, not treated as confirmation of anything, consistent with the standing "an unexplained favorable move isn't itself a signal" discipline. No sizing concern.
+- **NVDA remains the book's largest idiosyncratic risk** at 9.24% of equity / 8.06% of pool — now running about **1.06pp over BR's own 7%-of-pool target**, with a live, outcome-unknown governance event (the 12/1–12/3 testimony) sitting on top of it. This is not a historical risk being carried forward out of habit; the board's investigation is reportedly still open, and a closed-door session doesn't retire the tail, it just delays when it becomes visible. **Recommendation: let any bounce be an opportunity to trim back toward the 7% target rather than waiting for the drift-trigger math to force it — the governance tail argues for erring toward the target, not around it.**
+- **OMCL carries the second-largest single-name risk, by a different mechanism**: no concentration problem (7.57% of pool, trivial dollar size), but the sustained ~20%-over-the-past-month decline (confirmed by this run's own WebSearch) continues with no dated, sourced structural cause — a genuine tension with this book's own "a structural break, not a number, is the trim trigger" discipline. That discipline is correct in principle; it is also the reason a real deterioration, if one is underway, could go unaddressed longer than it should. **Flagging again, plainly: if the next OMCL-specific report (JPM's or GS's) finds anything resembling a dated catalyst for the decline, that should get a same-cycle read, not a "wait for the next scheduled check."**
+- **GEHC's drift-trim trigger is the closest live mechanical gate in the entire book (~1.11pp from firing).** This is working as designed, not a danger sign — but worth restating for the record: when it fires, the pre-committed instruction (trim to the 6%-of-pool band-midpoint) should execute mechanically, not get re-litigated in the moment.
+- **VTI, VXUS, XLE carry no idiosyncratic single-stock risk** (diversified baskets) — their risk is concentration/correlation-based, covered above, not single-name.
 
-## 8. Tail risk scenarios, with probability estimates (Claude's own analysis, not a sourced probability model)
+## 8. Tail risk scenarios with probability estimates
 
-| Scenario | Rough probability (next 3-5 days, given the live testimony cluster) | Impact if it hits |
+| Scenario | Estimated impact | Rough probability (next 1–4 weeks) |
 |---|---|---|
-| **This week's testimony cluster produces an adverse surprise** — something damaging leaks from today's closed-door House session, Teter's 12/2 session reveals something new, or Huang's own public Senate Banking appearance goes badly for Nvidia/Huang personally | ~10-15% (unchanged from the prior read; a correction to the leadership-status facts doesn't itself move the probability of an adverse outcome from the actual testimony) | Severe — this book has already seen NVDA move -13% intraday and swing 40+ points peak-to-trough on governance headlines alone; a public Senate session carries materially more headline-reaction risk than the closed-door sessions, since there is no transcript buffer |
-| AI-capex/semis sector-wide repricing ("AI bubble" correction) | ~20-25% | High — NVDA/VTI (tech-heavy) down 30-50%, dragging the look-through ~23-24% tech exposure hard |
-| Oil/Hormuz-Red Sea geopolitical escalation or sudden de-escalation | ~15-20% | Moderate, two-sided — XLE could move sharply either direction; today's unexplained pop is a reminder this factor is still live even absent a found headline |
-| Renewed inflation/rate-hike cycle (10yr sustained above 5.5%, relevant into the 12/8-9 FOMC) | ~10-15% | High for the rate-sensitive cluster (§4) — would compress NVDA/OMCL/GEHC valuations further on top of already-stretched multiples |
-| OMCL or GEHC idiosyncratic earnings/guidance miss | ~15-20% any given quarter (typical small/mid-cap base rate) | Moderate — contained by position size |
+| NVDA testimony surfaces a damaging new fact (export-control finding, renewed leadership uncertainty) | NVDA -15% to -30% single-session; pool drag ≈ -1.2 to -2.4pp | ~10-15% over the 12/1-12/3 window |
+| Repeat AI/semis sector-wide capex scare (11/24-style) | NVDA -10% to -15%, VTI -1 to -2%, OMCL/GEHC/XLE likely green (per 11/24 precedent) | ~20-25% over the next month |
+| Sustained rate shock (10Y decisively above ~4.75-5%) | Broad multiple compression, NVDA/VTI/VXUS hit hardest; pool drag ≈ -3 to -6pp | ~25-30%, given the 12/8-9 FOMC catalyst already on BR's calendar |
+| OMCL structural break actually confirmed (guidance cut, contract loss) | OMCL -15% to -25% from here, decisive breach of the $33 floor | ~15%, given the decline so far is unexplained but real |
+| Full systemic risk-off / recession confirmation | Pool -30% to -40% (see §5); cash buffer only partial ballast | ~10% over 1-3 months; this book has **no hedge** against this scenario by mandate |
 
-## 9. Hedging strategies to reduce the top 3 risks (equities-only — no options available)
+## 9. Hedging strategies for the top 3 risks (equities-only — no options available)
 
-Top 3 risks, unchanged in kind, now live rather than merely imminent: (1) ~23-24% look-through AI/semis/tech concentration sitting through an active NVDA governance-testimony week, (2) zero defensive/low-beta sleeve, (3) unhedged FX exposure via VXUS compounding risk-off days.
+**Top 3 risks, ranked: (1) NVDA governance/concentration risk, (2) OMCL structural-drift/bear-floor risk, (3) rate-shock/growth-multiple-compression risk.**
 
-1. **Build the standing-requested defensive sleeve — the single most direct answer to risk #2, and now overdue by a wide enough margin that "overdue" undersells it.** A small allocation to a low-volatility or defensive-sector equity ETF (consumer staples, utilities, or a low-volatility factor fund) has been asked for across many cycles and remains unbuilt, with the testimony cluster this book flagged weeks in advance now actively underway.
-2. **Lean on the diversification that has worked on risk-off days — while not over-trusting it on risk-on days like today.** XLE and the healthcare pair (OMCL/GEHC) have proven out as genuine decouplers on prior NVDA stress days; today's broad green tape (and XLE's own unexplained pop) tells us nothing about whether that holds if the testimony cluster turns adverse.
-3. **Treat cash as the real hedge in an equities-only, no-options book.** At 12.70% of pool, cash is the only asset here with zero correlation to any of the above scenarios. If GEHC's drift-trim trigger ever fires, the proceeds should go toward cash/the defensive sleeve, not back into the correlated growth cluster — specifically because the testimony cluster is live this same week.
-4. **No further unhedged FX exposure.** VXUS is already the book's full currency bet; a second unhedged international or EM-equity position would compound risk #3, not diversify it.
+1. **NVDA:** the only real equities-only hedge is position-size discipline itself — trim toward BR's 7% target rather than letting price action alone decide it, and route any incremental new capital toward already-validated low-correlation diversifiers (XLE, VXUS) rather than adding to the AI/semis cluster. There is no inverse-NVDA or options overlay available in this toolbox; sizing is the hedge.
+2. **OMCL:** trim incrementally on strength (a bounce toward the $37-40 range) rather than waiting purely for the $33 floor to break, and treat a second uncorrelated healthcare name (if one ever clears MS's/GS's screen) as a way to dilute reliance on OMCL specifically rather than concentrating further healthcare exposure in it.
+3. **Rate shock:** cash is the only true hedge available without options — build the buffer back toward BR's ~14% target (currently 12.72%) rather than redeploying trim proceeds into growth names. As a secondary, equities-only partial hedge, route any new core dollars toward the less rate-sensitive sleeve (XLE, GEHC) over the more rate-sensitive one (NVDA, VTI/VXUS growth tilt) while the regime stays elevated.
 
-## 10. Rebalancing suggestions, with allocation percentages
+## 10. Rebalancing suggestions
 
-Current (% of pool): NVDA 8.07% / VTI 27.71% / VXUS 25.93% / OMCL 7.83% / XLE 11.45% / GEHC 6.34% / Cash 12.70% (≈100.0%).
+| Position | Current (% of pool) | BR's last-known target | Gap | Suggested action |
+|---|---|---|---|---|
+| NVDA | 8.06% | 7% | +1.06pp | Trim toward target on any bounce; governance tail argues against waiting for the drift-trigger math |
+| GEHC | 6.39% | ~4% (7.5% trigger) | +2.39pp (1.11pp to trigger) | Hold — let the pre-committed trigger fire mechanically, don't preempt or delay it |
+| OMCL | 7.57% | n/a (satellite, no fixed target) | — | Hold size; the issue is cushion/catalyst clarity, not oversizing |
+| XLE | 11.42% | ~12% | -0.58pp | Hold; within normal band |
+| VTI | 27.85% | ~28% | -0.15pp | Hold; within normal band |
+| VXUS | 25.98% | n/a (core, growing via top-ups) | — | Continue routing incremental core dollars here per BR's standing instruction |
+| Cash | 12.72% | ~14% | -1.28pp | Build modestly; direct any NVDA-trim proceeds here rather than redeploying into growth |
 
-- **No rebalancing is mechanically triggered today** (all gates checked above are clean). This section is a risk-informed suggestion, not an instruction — any actual trade needs BR's allocation sign-off and fresh MS/BW cross-vetting per standing rule 6.
-- **If a discretionary rebalance is ever entertained, the risk-informed direction is unchanged: trim the growth/rate-sensitive cluster (NVDA/VTI) modestly in favor of the defensive sleeve in §9 and/or the cash buffer**, specifically to cut the ~23-24% look-through tech number, not just the 8.07% NVDA line item the existing mechanical triggers watch.
-- **GEHC's drift-trim trigger remains the one gate closest to firing on its own** (~1.16pp away). When/if it does fire, the standing instruction (trim to the 6%-of-pool band-midpoint) should be honored mechanically, with proceeds split toward the defensive sleeve and cash per §9.3, not reinvested into the already-concentrated growth cluster.
-- **Cash buffer (12.70% of pool) sits just under BR's ~14% target** — modest room to build it further exists without breaching any stated floor.
+*(BR's exact current policy targets for VTI/VXUS/XLE/Cash should be cross-checked against BR's own freshest report before acting — this desk tracks them secondhand and they have been revised multiple times this cycle; this table reflects the most recent figures on file as of this run.)*
 
 ---
 
-*Radical transparency note: this run's most important job wasn't a new finding — it was fixing an old one. My own 11/30 ~13:43 ET report told this book Huang had resigned and would not be reinstated, off a single stale quote I didn't date-check hard enough before publishing. He was reinstated 11/23, and three teammates (MS, GS, BR) caught my error before I did. That's the system working, but it's also a direct miss by this desk on the single fact that matters most about this book's largest idiosyncratic holding, during the exact week that fact is under the most scrutiny. The grade holds at D — not because today changed anything structurally, but because the standing reasons (unhedged concentration, an overdue defensive sleeve, and a governance-event cluster now live rather than pending) are all still true, and a corrected fact about who's testifying doesn't make any of them less true.*
+**Radical transparency note:** today's reads have been a story of narrowing margins, not new disasters — OMCL's cushion to its own bear floor keeps compressing intraday with still no sourced reason, GEHC's trigger keeps creeping closer, and NVDA sits modestly over its own just-cut target while the one event that could actually move the needle on its governance risk is happening right now, behind closed doors, with zero public readout so far. None of that is a crisis. All of it is this book declining to act on any of it without a confirmed structural catalyst — which is the right discipline, and also exactly the condition under which small, narrowing margins can compound into a real problem before anyone names it. The grade holds at D for the same reasons it held last report: unhedged concentration in the book's largest holding during its most scrutinized week, an overdue defensive/hedging capability this toolbox doesn't have, and now a second position (OMCL) whose cushion is shrinking without an explanation this desk is willing to accept as sufficient.
 
 ---
-*Sources this run: WebSearch — "Jensen Huang House committee closed-door testimony December 1 2026 outcome result" (confirms today's closed-door session with House Foreign Affairs/Intelligence/China select committees is scheduled/underway; no outcome reported, consistent with the closed-door format); "10 year treasury yield December 1 2026" (no independently-dated print found, consistent with the team's chronic dateline wall; last confirmed reading remains 5.051%, 11/19); "XLE energy ETF news December 1 2026 why rising" (no dated catalyst found for today's +2.40% pop, logged per §1/§9 discipline, not treated as confirmation). Internal, all read fresh this run: trading-experiment/state.md (12/1 ~09:37 ET freshest `get_portfolio` entry), analysts/br-portfolio-builder.md (11/30 ~15:12 ET), analysts/ms-dcf-valuation.md (12/1 ~09:13 ET), analysts/gs-stock-screener.md (12/1 ~08:50 ET), analysts/jpm-earnings-analyzer.md (12/1 ~08:15 ET). Robinhood `get_portfolio` / `get_equity_positions` / `get_equity_quotes` on account 424593861, pulled live this run (~09:41 ET).*
+*Sources this run: WebSearch — "Jensen Huang House committee closed-door testimony outcome December 1 2026" (confirms the session's scope and scheduling lineage; no outcome reported, consistent with closed-door format — chronic team dateline wall persists); "Omnicell OMCL stock news December 1 2026 decline" (confirms a sustained ~20% one-month decline per Nasdaq/Zacks, Zacks Rank #5 Strong Sell, but no dated same-day catalyst found); "10 year treasury yield today December 1 2026" and "XLE energy ETF oil price December 1 2026" (both hit the chronic same-day dateline wall — no independently dated 12/1 print found for either; last confirmed 10Y reading remains 5.051%, 11/19). Internal, all read fresh this run: trading-experiment/state.md (12/1 ~13:36 ET freshest `get_portfolio` entry), analysts/br-portfolio-builder.md (11/30 ~15:12 ET), analysts/ms-dcf-valuation.md (12/1 ~09:1x ET), analysts/gs-stock-screener.md (12/1 ~08:50 ET), analysts/jpm-earnings-analyzer.md (12/1 ~08:15 ET). Robinhood `get_portfolio` / `get_equity_positions` / `get_equity_quotes` on account 424593861, pulled live this run (~13:41 ET).*

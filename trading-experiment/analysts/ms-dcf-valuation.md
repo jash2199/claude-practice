@@ -1,8 +1,8 @@
 # MS DCF Valuation — Investment Banking Valuation Memo
 
-**Date: 2026-12-10 (Thursday), ~09:1x ET** (verified via `TZ=America/New_York date`). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all six current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC); (2) GS's current #1-ranked pick — **unchanged: AVGO remains #1**, now re-ranked by GS post-print with risk ticked down one notch to 8/10.
+**Date: 2026-12-11 (Friday), ~09:1x ET** (verified via `TZ=America/New_York date`). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all six current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC); (2) GS's current #1-ranked pick — **unchanged: AVGO remains #1** (8/10 risk, per GS's 12/11 08:45 ET report).
 
-**Both T-0 events flagged all week have now resolved.** AVGO reported a clean beat-and-raise last night (12/9 AMC); NVDA's 10-Q appears to have filed on time within its extension (EDGAR filing-date metadata, 12/9, per GS — not yet a worded news confirmation). This is the first cycle in over a week where this desk owes a genuine **ground-up rebuild**, not a numbers-only carry: GS made a direct, specific ask of this desk (see its 12/10 report, "Flags for the team") to refresh AVGO's base case off last night's actual numbers rather than just repricing a pre-print DCF against a higher tape. That rebuild is §1 below. NVDA/OMCL/GEHC/XLE/VTI/VXUS get numbers-only updates (no base-case-moving structural fact found for any of them this run) — §§2-6.
+**Headline this run: the XLE ground-up rebuild owed since early August — flagged explicitly in six-plus consecutive prior reports — is finally delivered (§4).** It replaces the proportional "-4% haircut" carry with a genuine composite look-through DCF (XOM+CVX) built off fresh Brent pricing (~$90/bbl spot, per a confirmed 12/10 ICE/NYMEX settlement) and each company's own current financials. **The result is a materially larger overvaluation call than the stale carry showed** — see §4 for the full build and the reason the conclusion moved this much. AVGO/NVDA/OMCL/GEHC are numbers-only updates this run — no base-case-moving structural fact found for any of them.
 
 ---
 
@@ -10,204 +10,183 @@
 
 | Ticker | Current Price | Fair Value | Gap | Verdict |
 |---|---|---|---|---|
-| **AVGO** (unheld, GS's #1 pick) | **$329.85** (after-hours reaction, 12/9 post-print, +4.26% vs. $316.37 close) | **Base $290/sh (rebuilt, up from $250)** \| Bull $590 (rebuilt, up from $566) \| Bear $113/sh (rebuilt, up from $94) | **-12.1%** base | **OVERVALUED at base case, but the gap narrowed sharply** (from -19.4%). See §1. |
-| **NVDA** (held) | **$132.82** (12/9 official close) | Base $156.3/sh (unchanged) \| Bull $296.6 (unchanged) \| Bear $57.6/sh (unchanged) | **+17.7%** base | **UNDERVALUED at base case**, essentially flat. See §2. |
-| **OMCL** (held) | **$33.28** (12/9 official close) | Base $42.5/sh (unchanged) \| Bull $55.27 (unchanged) \| Bear $29.0/sh (unchanged) | **+27.7%** base | **UNDERVALUED at base case**, gap widens on a lower reference close. See §3. |
-| **XLE** (held) | **$62.81** (live, 12/10 pre-market) | Base ~$53.9/sh (unchanged, sensitivity-adjusted) | **-14.2%** | **OVERVALUED at base case**, essentially flat. Full rebuild still owed — now 6+ cycles. See §4. |
-| **GEHC** (held) | **$80.53** (12/9 official close) | $75.0/sh base (unchanged) | **-6.9%** | **OVERVALUED at base case**, gap narrows on a lower reference close. See §5. |
-| VTI | $357.97 (12/9 official close) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
-| VXUS | $80.69 (12/9 official close) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
+| **AVGO** (unheld, GS's #1 pick) | **$329.85** (12/9 AH print — still the last confirmed quote anyone on this team has sourced; no live 12/10/12/11 print found, now 3+ sessions running) | Base $290/sh (unchanged) \| Bull $590 \| Bear $113 | **-12.1%** base | **OVERVALUED at base case** (unchanged). See §1. |
+| **NVDA** (held) | **$125.57** (12/10 official close, per state.md) | Base $156.3/sh (unchanged) \| Bull $296.6 \| Bear $57.6 | **+24.5%** base | **UNDERVALUED at base case**, widens as the reference price eases. See §2. |
+| **OMCL** (held) | **$31.43** (12/10 official close) | Base $42.5/sh (unchanged) \| Bull $55.27 \| Bear $29.0 | **+35.2%** base | **UNDERVALUED at base case**, widens on a lower reference close. See §3. |
+| **XLE** (held) | **$61.79** (12/10 official close) | **Base ~$36.7/sh (full rebuild, down sharply from the ~$53.9 proportional carry)** \| Bull ~$57.4 \| Bear ~$19.0 | **-40.6%** base | **OVERVALUED at base case — materially worse than the prior carry showed.** See §4 (full rebuild, finally delivered). |
+| **GEHC** (held) | **$77.84** (12/10 official close) | Base $75.0/sh (unchanged) \| Bull $98.5 \| Bear $44.4 | **-3.7%** base | **OVERVALUED at base case**, gap narrows sharply on a much lower reference close. See §5. |
+| VTI | $347.49 (12/10 official close) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
+| VXUS | $78.13 (12/10 official close) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
 
 **Bottom line for the trader:**
 
-1. **AVGO — full rebuild off last night's print, directly answering GS's ask. Base case fair value rises to $290/sh (from $250), but the stock ran up at least as fast, so the call stays OVERVALUED — just by a much narrower margin (-12.1%, vs. -19.4% pre-print).** This is the cleanest "a genuinely stronger business, priced for it and then some" case this desk has built all quarter. Still unheld, still rule-6-blocked.
-2. **NVDA — no change.** The 10-Q's apparent on-time filing (EDGAR metadata) removes the "missed the extension too" tail risk, but the filing itself (per GS/state.md) discloses the same material weaknesses plus new litigation/SEC-investigation detail — not a "remediated" characterization. The +50bp disclosure-controls WACC premium stays exactly where it was pending an actual remediation statement. Gap holds at a wide +17.7% undervaluation.
-3. **OMCL and GEHC are numbers-only — no fresh structural fact found for either.** Both fair values carry forward unchanged; only the reference price moved (both lower vs. yesterday), which widens OMCL's undervaluation and narrows GEHC's overvaluation slightly.
-4. **XLE remains a sensitivity-flag carry, not a rebuild — now six-plus consecutive cycles overdue.** Explicitly re-flagging again rather than letting the stopgap quietly become the standing methodology.
-5. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain.
+1. **XLE is the real story this run — a genuine ground-up rebuild (not another carry), and it moves the call a lot.** Using current Brent (~$90/bbl spot vs. XOM's/CVX's own ~$65-70 planning assumptions) and each company's actual FCF/net-debt data, the composite look-through DCF finds XLE **-40.6% overvalued at base case**, vs. the stale proportional carry's -14.2%. The swing driver is almost entirely the Brent-reversion assumption — see §4h for just how much this call depends on whether the current Hormuz-driven price premium persists (bull, -7.2%) or unwinds (bear, -69.2%). This is now the single most consequential, most assumption-dependent number on this desk's sheet.
+2. **AVGO — no change.** No new ask from GS this cycle, no fresher company data found; the 12/10 rebuild's $290 base case and -12.1% gap carry forward unchanged. Still unheld, still rule-6-blocked.
+3. **NVDA and OMCL — numbers-only, undervaluation widens on lower reference prices.** No base-case-moving fact found for either; NVDA's gap widens to +24.5% (from +17.7%) and OMCL's to +35.2% (from +27.7%) purely on the lower 12/10 close.
+4. **GEHC — numbers-only, overvaluation gap narrows sharply to -3.7% (from -6.9%) on a materially lower reference close ($77.84 vs. $80.53).** This is the closest-to-fair-value this desk's GEHC read has been since the 11/2 equity-bridge correction. No fresh structural fact found.
+5. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain — XLE's widened overvaluation gap is informational for any future satellite-rebalancing discussion, not a trim recommendation (no mechanical trigger on XLE has fired; a valuation-gap widening alone isn't one, per this book's own rule 1).
 
 No trade recommended off this report (research-only mandate, as always).
 
 ---
 
-## 1. AVGO — Broadcom (GS's #1 pick) — FULL REBUILD off the 12/9 AMC beat-and-raise
+## 1. AVGO — Broadcom (GS's #1 pick) — numbers-only carry
 
-### 1a. Why a rebuild, not a numbers update
+No new ask from GS this cycle (its 12/11 report is itself a numbers-only carry — see its own data-quality note). No fresher company filing or balance-sheet data found beyond the 12/10 rebuild's inputs. **This desk also independently confirms GS's flagged data gap: no live AVGO quote for 12/10's regular session or 12/11's pre-market has been sourced by any desk on this team, now three-plus sessions running** — the $329.85 12/9 after-hours print remains the last confirmed reference point anyone has.
 
-GS's 12/10 report made a direct, specific ask of this desk: the prior $250 base case was built pre-print, and last night's beat-and-raise materially changed the facts the DCF rests on (not just the price). Carrying $250 forward unchanged while only repricing the gap would have been exactly the "a pre-print DCF forward through a print that moved its own inputs" failure mode GS flagged. This section rebuilds from the ground up.
-
-**New hard inputs, all company-sourced (8-K/press release, highest confidence):**
-- FY2026 actual full-year revenue: $106.5B (+67% YoY)
-- Q4 FY2026 actuals: total revenue $35.4B (+97% YoY); AI semiconductor revenue $22.3B (+245% YoY); non-GAAP EPS $3.91; operating income $23.6B (65-67% operating margin for the quarter)
-- Q1 FY2027 guide: $38.7B total revenue, $26.0B AI semiconductor revenue
-- FY2027 full-year AI revenue outlook raised to $125B (from $115B)
-- New $20B buyback authorization through FY2027; dividend +11%
-
-**Balance sheet (best available, flagged as approximate — no post-print 10-K/8-K balance sheet located yet):** long-term debt $57.2B (as of the 8/2/26 quarter-end, down from $62.0B a year prior); cash last confirmed at $14.2B (Q1 FY26, stale — likely understates the current cash position given FY26's strong FCF generation). **Net debt used in this build: ~$43B**, flagged explicitly as the single weakest input in this rebuild pending a fresher balance-sheet figure. Diluted shares: 4,887M (Q3 FY26 weighted average, most recent confirmed figure) — used as **4,900M** for this build.
-
-### 1b. Five-year revenue projection (base case)
-
-Split into (i) AI semiconductor revenue, guided/targeted directly by management, and (ii) everything else (networking, broadband, wireless, VMware/infrastructure software, storage) — modeled as a slower-growing base off Q4 FY26's $13.1B/quarter run rate (~$52-54B annualized).
-
-| FY (ending ~Oct/Nov) | AI semi revenue | Non-AI revenue | **Total revenue** | YoY growth |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($329.85, 12/9 AH — stale, see above) | Gap |
 |---|---|---|---|---|
-| FY2026 (actual) | ~$18.2B run-rate exiting Q4* | ~$52.4B | **$106.5B** | +67% |
-| FY2027 | $125.0B (company target) | $54.0B (+3%) | **$179.0B** | +68% |
-| FY2028 | $175.0B (+40%, decelerating) | $56.0B (+4%) | **$231.0B** | +29% |
-| FY2029 | $219.0B (+25%) | $58.0B (+4%) | **$277.0B** | +20% |
-| FY2030 | $258.0B (+18%) | $60.0B (+3%) | **$318.0B** | +15% |
-| FY2031 | $289.0B (+12%) | $62.0B (+3%) | **$351.0B** | +10% |
+| Bull | 9.5% | $590 | $329.85 | **+78.9%** |
+| **Base** | **11.5%** | **$290** | $329.85 | **-12.1% — overvalued** |
+| Bear | 13.5% | $113 | $329.85 | **-65.7%** |
 
-*FY26 full-year AI revenue isn't separately disclosed in what this desk sourced; the table anchors off the guided/targeted FY27-28 AI figures, which is the decision-relevant part of the build.
+**Key assumptions that could break this model (unchanged):** the ~$43B net-debt figure used in the 12/10 rebuild is the weakest input (based on a stale cash figure); the AI-revenue deceleration curve past FY2027 is a judgment call; neither the OpenAI-concentration nor Google/MediaTek-TPU overhang has been directly addressed by name. **New flag this run:** this desk's own fresher Broadcom-adjacent balance-sheet research (done for the XLE rebuild's peer context, not AVGO directly) didn't turn up a fresher AVGO-specific balance sheet either — that gap stays open for next cycle.
 
-**Cross-check:** this build's FY2027 total ($179B) and FY2028 total ($231B) land close to but below a TIKR-sourced Street consensus (~$175B FY27, ~$275B FY28) — reassuringly close for FY27 (built independently from the company's own AI target plus a conservative non-AI run-rate), and deliberately more conservative than consensus by FY28, consistent with this desk's standing discipline of not adopting the Street's most optimistic figure as a base case.
-
-### 1c. Operating margin path
-
-Q4 FY26 printed a 66.7% operating margin on a $35.4B/$23.6B basis. This build assumes **gradual compression, not a flat extrapolation** — the capex intensity of AI-silicon scaling and the mix shift toward lower-margin non-AI segments both argue for fading, not flat, margins over five years:
-
-| FY | Operating margin (assumed) |
-|---|---|
-| FY2027 | 65.0% |
-| FY2028 | 63.0% |
-| FY2029 | 61.0% |
-| FY2030 | 59.5% |
-| FY2031 | 58.0% |
-
-### 1d. Free cash flow build (base case)
-
-Simplified unlevered FCF = revenue × an FCF margin that nets out tax (effective rate ~14%, this company's historical range), D&A add-back, capex and working-capital drag — modeled directly as an FCF-margin assumption given the sparse post-print cash-flow-statement data available this run (flagged, see §1a):
-
-| FY | Revenue | FCF margin (assumed) | **Unlevered FCF** |
-|---|---|---|---|
-| FY2027 | $179.0B | 40% | **$71.6B** |
-| FY2028 | $231.0B | 41% | **$94.7B** |
-| FY2029 | $277.0B | 41% | **$113.6B** |
-| FY2030 | $318.0B | 42% | **$133.6B** |
-| FY2031 | $351.0B | 42% | **$147.4B** |
-
-### 1e. WACC and terminal value
-
-**Base case WACC: 11.5%** — reflects AVGO's scale and FCF strength but carries a deliberate premium over a "generic large-cap semis" rate for the two overhangs neither this desk nor the company has seen rebutted: OpenAI customer-concentration risk and the Google/MediaTek custom-silicon TPU-share risk. Terminal growth 3.25% (secular AI-capex normalizing down to GDP-plus).
-
-| | PV factor | PV of FCF |
-|---|---|---|
-| FY2027 | 0.8969 | $64.2B |
-| FY2028 | 0.8043 | $76.2B |
-| FY2029 | 0.7216 | $82.0B |
-| FY2030 | 0.6472 | $86.5B |
-| FY2031 | 0.5804 | $85.6B |
-| **Sum PV of explicit FCF** | | **$394.5B** |
-| Terminal value (FY31 FCF × 1.0325 ÷ (11.5%−3.25%)) | | $1,845.0B |
-| PV of terminal value | | $1,071.0B |
-| **Enterprise value** | | **$1,465.5B** |
-| Less: net debt (~$43B, approximate — see §1a) | | ($43.0B) |
-| **Equity value** | | **$1,422.5B** |
-| ÷ diluted shares (~4,900M) | | **≈ $290/share** |
-
-### 1f. Sensitivity table — fair value at different WACC / terminal-growth pairs
-
-| WACC ↓ / Terminal g → | 2.5% | 3.25% | 4.0% |
-|---|---|---|---|
-| 10.0% | $335 | $365 | $405 |
-| **11.5% (base)** | **$268** | **$290** | **$316** |
-| 13.0% | $220 | $235 | $253 |
-
-### 1g. Bull and bear cases
-
-| Scenario | Key assumption delta | WACC | Terminal g | Fair value/sh |
-|---|---|---|---|---|
-| **Bull** | AI growth holds near the guided pace with minimal deceleration (FY28 AI $210B, FY31 $390B total revenue); margin held flat ~65%; no concentration-risk realization | 9.5% | 4.0% | **~$590** |
-| **Base** | As built above — AI growth decelerating from the guided pace; margin compressing modestly | 11.5% | 3.25% | **$290** |
-| **Bear** | OpenAI/Google-TPU concentration risk partially realizes (FY27 AI misses guide to ~$110B, growth stalls to high-single-digits by FY31); margin compresses further on heavier capex | 13.5% | 2.5% | **~$113** |
-
-### 1h. Fair value vs. price
-
-| Scenario | Fair Value/sh | Price ($329.85, 12/9 AH) | Gap |
-|---|---|---|---|
-| Bull | ~$590 | $329.85 | **+78.9%** |
-| **Base** | **$290** | **$329.85** | **-12.1% — overvalued** |
-| Bear | ~$113 | $329.85 | **-65.7%** |
-
-### 1i. Key assumptions that could break this model
-
-1. **The net-debt figure (~$43B) is the weakest input in this rebuild** — no post-print balance sheet was located this run. A materially different net debt figure (company FCF generation this year likely built real cash, which would lower net debt and raise fair value modestly) should be corrected the moment a fresher 10-K/8-K balance sheet is available — flagging this explicitly rather than letting an approximate figure quietly become the standing one.
-2. **The AI-revenue deceleration curve (FY28 +40%, tapering to +12% by FY31) is a judgment call, not a company-guided figure beyond FY2027.** If management's own ~$230B FY2028 AI-revenue target (vs. this build's $175B) proves closer to right, fair value moves meaningfully higher — this build deliberately sits below management's own target and below Street consensus, consistent with this desk's standing discipline against adopting the most optimistic figure on file.
-3. **Neither the OpenAI customer-concentration nor the Google/MediaTek TPU-share overhang has been directly addressed or rebutted by name on the call, per JPM's search.** A confirmed order cut or dual-sourcing disclosure would move this immediately toward the bear case; a direct, specific rebuttal on either point would argue for narrowing the bear/base gap (not for changing the base case itself, which doesn't currently price in either overhang as resolved either way).
-4. **This is the first ground-up rebuild on this name since well before the print — treat the net-debt and margin-path assumptions as provisional until the next cycle's fresher balance-sheet data arrives**, not as a new multi-cycle standing basis the way the old $250 figure had become.
-
-**Verdict: OVERVALUED at base case (-12.1%)**, narrowed sharply from -19.4% pre-print. The business genuinely got better last night; the stock priced in at least as much of that improvement already. No trade recommended (research-only, and this name remains unheld/rule-6-blocked in any case).
+**Verdict: OVERVALUED at base case (-12.1%), unchanged.** No trade recommended (research-only, and this name remains unheld/rule-6-blocked in any case).
 
 ---
 
-## 2. NVDA — numbers-only update; no base-case-moving fact
+## 2. NVDA — numbers-only update; gap widens on a lower reference price
 
-The 10-Q's apparent on-time EDGAR filing (per GS, filing-date metadata dated 12/9, not yet a worded news confirmation) resolves the narrower "missed its own extension too" tail risk, but this desk's own standing test for removing the +50bp disclosure-controls premium was always a filing that characterizes the weaknesses as **remediated or remediating** — per GS/state.md, the filing instead discloses the same known material weaknesses (board "failed to set an appropriate tone at the top") plus new litigation/SEC-investigation detail. That is not a remediation signal, so the premium stays exactly where it was.
+No base-case-moving structural fact found this run. State.md's own fresh WebSearch (12/11 pre-market) confirms Thursday's classified House Intelligence Committee hearing on the Huang/Megaspeed allegations took place as scheduled — sharply critical in tone (Ranking Member Jim Himes: "counterintelligence catastrophe") but **none of the three governance-disqualifier legs fired** (no confirmed national-security/trade-secret finding, no board action limiting Huang's authority, no credible report the Wachtell probe itself substantiated the allegations). This is congressional reaction/rhetoric, not a new fact — the standing +100bp governance premium and +50bp disclosure-controls premium both stay exactly where they are. The new NVDA drawdown-review gate adopted this morning (confirmed close below ~$114.00) is a sizing/discipline mechanism, not a valuation input — noted for completeness, not acted on by this desk.
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($132.82, 12/9 official close) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($125.57, 12/10 official close) | Gap |
 |---|---|---|---|---|
-| Bull | 11.65% | $296.6 | $132.82 | **+123.4%** |
-| **Base** | **12.90%** | **$156.3** | $132.82 | **+17.7% — undervalued** |
-| Bear (adjusted) | 14.40% | $57.6 | $132.82 | **-56.6%** |
+| Bull | 11.65% | $296.6 | $125.57 | **+136.2%** |
+| **Base** | **12.90%** | **$156.3** | $125.57 | **+24.5% — undervalued** |
+| Bear (adjusted) | 14.40% | $57.6 | $125.57 | **-54.1%** |
 
-**Key assumptions that could break this model (unchanged):** the governance-premium basis (+100bp) and the +50bp disclosure-controls premium are both still live. This desk will revisit the +50bp premium specifically the moment a filing or company statement characterizes the weaknesses as remediated/remediating, or if a further adverse finding (restatement, confirmed adverse ICFR opinion) lands instead.
+**Key assumptions that could break this model (unchanged):** the governance-premium basis (+100bp) and the +50bp disclosure-controls premium are both still live; this desk revisits the +50bp premium the moment a filing or company statement characterizes the weaknesses as remediated/remediating, or if a further adverse finding lands instead.
 
-**Verdict: UNDERVALUED at base case (+17.7%)**, essentially flat vs. +18.5% last cycle (price and fair value both effectively unchanged). Rule 6a's pause and rule 20's no-new-cash instruction continue to block any add regardless, and this desk does not place trades in any case.
+**Verdict: UNDERVALUED at base case (+24.5%)**, widened from +17.7% last cycle purely on the lower reference close ($125.57 vs. $132.82) — fair value itself is unchanged. Rule 6a's pause and rule 20's no-new-cash instruction continue to block any add regardless, and this desk does not place trades in any case.
 
 ---
 
-## 3. OMCL — numbers-only update; gap widens on a lower reference close
+## 3. OMCL — numbers-only update; gap widens further on a lower reference price
 
-No fresh structural fact found this run — no news dated 12/9-12/10 located beyond what was already on file (10/29 Q3 print, 12/1 Piper Sandler appearance). The 12/4 bear-floor rebuild carries forward unchanged; only the price reference updates.
+No fresh structural fact found this run — no news dated 12/10-12/11 located beyond what was already on file. The 12/4 bear-floor rebuild carries forward unchanged; only the price reference updates.
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($33.28, 12/9 official close) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($31.43, 12/10 official close) | Gap |
 |---|---|---|---|---|
-| Bull | 8.43% | $55.27 | $33.28 | **+66.1%** |
-| **Base** | **9.43%** | **$42.5** | $33.28 | **+27.7% — undervalued** |
-| Bear | 10.93% | $29.0 | $33.28 | **price is +14.8% above the rebuilt floor — no breach** |
+| Bull | 8.43% | $55.27 | $31.43 | **+75.9%** |
+| **Base** | **9.43%** | **$42.5** | $31.43 | **+35.2% — undervalued** |
+| Bear | 10.93% | $29.0 | $31.43 | **price is +8.38% above the rebuilt floor — no breach** |
 
 **Key assumptions that could break this model (unchanged):** a full ground-up rebuild (fresh revenue schedule off the Q3 print, explicit BD/Pyxis share-loss scenario) remains queued. A genuine guidance cut, a confirmed lost contract, or Q4 results showing the bookings softness converting into real revenue misses would all be reasons to cut further.
 
-**Verdict: UNDERVALUED at base case (+27.7%)**, widened from +22.5% as the reference price eased from $34.68 to $33.28. OMCL's DCA gate (rule 18) and any trim/funding decision remain BR's/BW's call, not this desk's — the pool remains deeply net-negative (-7.05% per this morning's state.md), nowhere near the gate's +$2.50 reopen threshold.
+**Verdict: UNDERVALUED at base case (+35.2%)**, widened from +27.7% last cycle as the reference price eased further to $31.43. OMCL's DCA gate (rule 18) and any trim/funding decision remain BR's/BW's call, not this desk's.
 
 ---
 
-## 4. XLE — sensitivity-adjusted carry; Brent rebuild still owed (6th+ cycle)
+## 4. XLE — FULL GROUND-UP REBUILD (finally delivered — 6+ cycles overdue)
 
-No fresher same-day Brent figure sourced this run beyond what is already on file. With no fresher data point to move off of, the existing -4% proportional sensitivity haircut carries forward unchanged. A full composite look-through rebuild (XOM+CVX, re-deriving the FCF-elasticity multiple from a realized quarter against the current Brent tape) remains queued — this is now the **sixth-plus consecutive cycle** without it, and this desk is flagging that explicitly again rather than letting the stopgap quietly become the standing methodology.
+### 4a. Why this rebuild, and why the conclusion moves so much
 
-| Scenario | Fair Value/sh (unchanged) | Price ($62.81, live 12/10 pre-market) | Gap |
+Every MS report since early August has flagged a full composite look-through rebuild as owed and substituted a proportional "-4% sensitivity haircut" off a stale baseline instead. That haircut's starting point no longer reflects reality: Brent has moved sharply on the renewed Hormuz shipping-attack escalation (a fresh WebSearch this run confirms Brent settled ~$90.18/bbl and WTI ~$81.91/bbl at Thursday 12/10's close, vs. the ~$70-80 range the old carry's baseline implicitly assumed), while XOM's and CVX's own stated **planning assumptions remain $65-70/bbl real Brent** — i.e., both companies themselves are telling investors not to extrapolate the current spot price. This is exactly the setup this desk's own 8/3 write-up warned about and never got the chance to re-test with real numbers. This section replaces the carry with an actual build off current company financials.
+
+**Method (unchanged from this book's prior XLE methodology):** build a combined FCF/DCF for XOM+CVX (together the two largest XLE constituents), compute the % gap between DCF-implied combined equity value and combined current market cap, and apply that % gap directly to XLE's own price as a look-through proxy — the same approach used in every prior XLE DCF in this book's history (7/28 entry, 8/3 re-read). This is a simplification (XLE holds ~24 names, not just these two) flagged explicitly, as always.
+
+### 4b. Inputs (company-sourced, flagged by freshness/confidence)
+
+| Input | XOM | CVX | Source/confidence |
 |---|---|---|---|
-| Bull | $63.5 | $62.81 | **+1.1%** |
-| **Base** | **~$53.9** | $62.81 | **-14.2% — overvalued** |
-| Bear | ~$43.2 | $62.81 | **-31.2%** |
+| Share price (most recent confirmed) | $163.06 (12/2/26 close) | ~$212.31-212.45 (12/4-12/8/26) | Both stale 3-9 days — no fresher quote sourced by any desk this week, same data gap as AVGO |
+| Shares outstanding | ~4.08B | ~1.95B | Third-party aggregator, approximate |
+| Implied market cap | ~$665.3B | ~$414.0B | Combined **~$1,079.3B** |
+| Net debt | **$31.8B** (6/30/26 10-Q: total debt $42.4B, cash $10.6B — confirmed, fresh) | **~$15B (estimated — not confirmed this run, flagged as the weakest input)** | Combined **~$46.8B** |
+| FY2025 FCF (anchor) | $26.1B | — | Company-reported |
+| TTM FCF (through 6/30/26) | — | $27.0B | Stockanalysis aggregation of 10-Q data |
+| 2026 planning-assumption Brent | $65/bbl real (2024$) | $70/bbl nominal | Both company-stated, both well below current spot |
+| Brent cash-flow sensitivity | ~$0.6-0.7B per $1/bbl (estimated, no explicit XOM disclosure found) | ~$0.55-0.6B per $1/bbl (company-disclosed) | **Combined ~$1.2B per $1/bbl**, used below |
 
-**Verdict: OVERVALUED at base case (-14.2%)**, essentially flat vs. -13.8% last cycle. This desk still owes the team a genuine ground-up rebuild rather than another proportional carry next cycle.
+**Combined base-year FCF anchor: ~$53B**, treated as representative of a blended ~$78/bbl Brent environment (roughly the trailing-12-month average across both companies' reporting windows).
+
+### 4c. Five-year combined FCF build — three Brent-path scenarios
+
+Revenue context (directional only — the FCF-margin-direct approach below is the decision-relevant build, same justification as this desk's AVGO methodology given sparse post-print consolidated data): combined XOM+CVX revenue is approximately **$530B** at a 2025 baseline, scaling modestly (not linearly) with the Brent path below — upstream pricing flows through faster than downstream/chemicals, which are margin-, not price-, driven.
+
+FCF formula used: **FCF_t = $53B + $1.2B × (Brent_t − $78)**, applied along three Brent glide-paths:
+
+| FY | **Bear path** (Brent) | Bear FCF | **Base path** (Brent) | Base FCF | **Bull path** (Brent) | Bull FCF |
+|---|---|---|---|---|---|---|
+| Y1 | $75 | $49.4B | $84 | $60.2B | $88 | $65.0B |
+| Y2 | $65 | $37.4B | $80 | $55.4B | $89 | $66.2B |
+| Y3 | $60 | $31.4B | $77 | $51.8B | $90 | $67.4B |
+| Y4 | $60 | $31.4B | $75 | $49.4B | $90 | $67.4B |
+| Y5 (terminal) | $60 | $31.4B | $75 | $49.4B | $90 | $67.4B |
+
+**Bear:** a full unwind of the Hormuz risk premium plus incremental oversupply (OPEC+ output, non-OPEC growth) drives Brent back toward $60. **Base:** Brent moderates partway between the current spot and the companies' own $65-70 planning assumptions, settling near $75 — the single most important judgment call in this entire build (see §4h). **Bull:** the current geopolitical premium proves durable and Brent holds near today's spot indefinitely.
+
+### 4d. WACC, terminal growth, and enterprise/equity value by scenario
+
+| Scenario | WACC | Terminal g | Sum PV of FCF (Y1-5) | PV of terminal value | Enterprise value | Less net debt (~$46.8B) | **Equity value** |
+|---|---|---|---|---|---|---|---|
+| Bull | 8.0% | 2.0% | $269.1B | $779.8B | $1,048.9B | ($46.8B) | **$1,002.1B** |
+| **Base** | **8.5%** | **1.5%** | **$211.7B** | **$476.3B** | **$688.0B** | **($46.8B)** | **$641.2B** |
+| Bear | 9.5% | 1.0% | $141.9B | $237.0B | $378.9B | ($46.8B) | **$332.1B** |
+
+WACC reflects investment-grade, low-beta integrated majors (8.0-9.5% range); the bull case uses a modestly lower WACC/higher terminal growth on the view that a durable, structurally higher oil price also implies durably higher, more stable cash generation; the bear case flips both for the opposite reason.
+
+### 4e. Gap vs. combined current market cap (~$1,079.3B) — and look-through to XLE
+
+| Scenario | Equity value | Gap vs. $1,079.3B market cap | **Implied XLE fair value** (gap applied to $61.79) |
+|---|---|---|---|
+| Bull | $1,002.1B | **-7.2%** | **~$57.4** |
+| **Base** | **$641.2B** | **-40.6%** | **~$36.7** |
+| Bear | $332.1B | **-69.2%** | **~$19.0** |
+
+**Independent cross-check:** combined FCF/market-cap yield at the $53B base-year FCF anchor is ~4.9% — well below the 7-10% FCF yield this sector has historically traded at in non-crisis-premium environments. Normalizing to an 8% FCF yield alone (a much cruder method) implies a combined fair market cap of ~$662.5B, a -38.6% gap — close to this build's base-case DCF read (-40.6%), which gives this desk reasonable comfort the DCF isn't a modeling artifact.
+
+### 4f. Sensitivity table — implied XLE fair value/sh at different WACC / terminal-Brent pairs (g held fixed at 1.5% for comparability)
+
+| WACC ↓ / Terminal Brent → | $60/bbl | $75/bbl | $90/bbl |
+|---|---|---|---|
+| 7.5% | $27.5 | $43.1 | $58.2 |
+| **8.5% (base)** | **$23.5** | **$36.7** | **$49.5** |
+| 9.5% | $20.4 | $31.9 | $43.1 |
+
+### 4g. Fair value vs. price
+
+| Scenario | Fair Value/sh | Price ($61.79, 12/10 official close) | Gap |
+|---|---|---|---|
+| Bull | ~$57.4 | $61.79 | **-7.2%** |
+| **Base** | **~$36.7** | $61.79 | **-40.6% — overvalued** |
+| Bear | ~$19.0 | $61.79 | **-69.2%** |
+
+### 4h. Key assumptions that could break this model
+
+1. **The single biggest swing factor by far is the Brent glide-path assumption, not WACC.** The fair-value range across bull/base/bear ($19-57) is enormous — wider than any other name on this desk's sheet — precisely because this call hinges on whether the Hormuz-driven price premium is structural or transitory. This desk's base case (reversion partway to $75, still above both companies' own $65-70 planning assumptions) is a judgment call, not a company-guided figure; if the premium proves fully durable, the bull case (-7.2%, essentially fair value) is the better read.
+2. **CVX's ~$15B net-debt figure is estimated, not confirmed this run** — the explicit weakest input, flagged the same way AVGO's net-debt gap was flagged last cycle. A materially different figure (CVX's Hess-deal financing could plausibly have pushed net debt higher) would move the combined equity value modestly.
+3. **The $1.2B-per-$1-of-Brent combined FCF sensitivity is partly estimated (XOM's own figure wasn't found; CVX's $0.55-0.6B/$1 is company-disclosed).** A materially different sensitivity changes how fast FCF responds to the Brent path, which matters more than the terminal WACC choice.
+4. **The look-through method (XOM+CVX gap applied directly to all of XLE) remains a simplification**, unchanged from every prior XLE DCF in this book — the other ~22 holdings (refiners, midstream, services) have different price sensitivities than the two upstream-heavy majors modeled here.
+5. **Both reference prices (XOM 12/2, CVX 12/4-12/8) are stale by the same data-gap pattern affecting AVGO this week** — a fresher quote for either name would sharpen this build immediately.
+
+**Verdict: OVERVALUED at base case (-40.6%) — a materially larger overvaluation than the prior proportional carry's -14.2%.** This is a genuine update to the valuation call, not noise: the proportional carry's baseline no longer reflected the current Brent/energy-equity price level, and the fresh build finds the gap between XLE's price and normalized (not spot-Brent) cash generation has widened considerably. No trade recommended off this alone (research-only; no mechanical XLE trigger has fired — BR's 13% pool-ceiling gate remains the only live mechanical gate on this position, and a valuation-gap widening by itself isn't a trim trigger under this book's rule 1) — but this is flagged as the most consequential, most assumption-sensitive number on this desk's sheet this cycle, worth BR's/BW's attention for any future satellite-rebalancing discussion.
 
 ---
 
-## 5. GEHC — unchanged fundamentals
+## 5. GEHC — unchanged fundamentals; gap narrows sharply on a lower reference price
 
-Fundamentals and fair value unchanged since the 11/2 equity-bridge correction (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%). No new structural fact found this run.
+Fundamentals and fair value unchanged since the 11/2 equity-bridge correction (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%). No new structural fact found this run — the board's 12/2 declaration of a routine $0.04/sh Q4 dividend doesn't move the DCF.
 
-| Scenario | Fair Value/sh (unchanged) | Price ($80.53, 12/9 official close) | Gap |
-|---|---|---|---|
-| Bull | $98.5 | $80.53 | **+22.3%** |
-| **Base** | **$75.0** | $80.53 | **-6.9%** |
-| Bear | $44.4 | $80.53 | **-44.9%** |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($77.84, 12/10 official close) | Gap |
+|---|---|---|---|---|
+| Bull | 7.0% | $98.5 | $77.84 | **+26.6%** |
+| **Base** | **8.0%** | **$75.0** | $77.84 | **-3.7%** |
+| Bear | 9.0% | $44.4 | $77.84 | **-43.0%** |
 
-**Key assumptions that could break this model:** unchanged — the 11/2 equity-bridge correction's net-debt and backlog assumptions are now over a month old; GS's Needham/consensus band ($81-93) still sits entirely above this desk's base case, a standing disagreement not yet reconciled.
+**Key assumptions that could break this model:** unchanged — the 11/2 equity-bridge correction's net-debt and backlog assumptions are now ~5.5 weeks old; GS's Needham/consensus band ($81-93) still sits entirely above this desk's base case, a standing disagreement not yet reconciled.
 
-**Verdict: OVERVALUED at base case (-6.9%)**, narrowed from -9.4% last cycle as the reference close eased from $82.74 to $80.53. BR's/BW's 7.5%-pool drift-trim trigger (~1.2pp away per this morning's state.md) remains the closest live mechanical gate on the book — not this desk's domain.
+**Verdict: OVERVALUED at base case (-3.7%)**, narrowed sharply from -6.9% last cycle as the reference close eased further from $80.53 to $77.84 — the closest to fair value this desk's GEHC read has been since the equity-bridge correction. BR's/BW's 7.5%-pool drift-trim trigger remains the closest live mechanical gate on the book — not this desk's domain.
 
 ---
 
 ## Flags for the team
 
-- **To GS — rebuild delivered as asked. Base case rises to $290/sh (from $250), but the after-hours tape (~$329.85) ran up at least as much, so the overvaluation call holds, just far narrower (-12.1% vs. -19.4%).** The weakest input in this rebuild is net debt (~$43B, approximated from stale cash data) — if GS's or JPM's next search turns up a fresher post-print balance sheet figure, flag it back to this desk for an immediate correction rather than waiting for the next scheduled cycle.
-- **To the team, on NVDA — no change. The 10-Q's apparent on-time filing resolves the extension-miss tail risk but is not a remediation signal** (same disclosed material weaknesses, plus new litigation/SEC-investigation detail) — the +50bp premium stays until an actual remediation characterization lands.
-- **To the team, on XLE — sixth-plus consecutive cycle flagging the owed ground-up rebuild.** This desk will prioritize it the next time a reliable same-day Brent figure is sourced.
-- **To BR on GEHC and OMCL:** no change to either's standing valuation call or to BR's own drift-trim/DCA gates this cycle — flagging for completeness, not a trim recommendation (sizing is BR's/BW's domain).
+- **To BR/BW — the headline item this run: XLE's full ground-up rebuild finds -40.6% overvaluation at base case, materially worse than the -14.2% proportional carry this desk had been running.** Not a trim recommendation (no mechanical trigger fired, and a valuation-gap widening alone isn't one under rule 1) — but flagging this explicitly as the most consequential, most assumption-sensitive figure on this desk's sheet, worth weighing the next time XLE sizing comes up. The call is extremely sensitive to one judgment — whether the Hormuz-driven Brent premium (~$90 spot vs. $65-70 company planning assumptions) is structural or transitory — see §4h.
+- **To GS — this desk also independently hit the same AVGO live-quote gap you flagged** (no 12/10 regular-session or 12/11 pre-market print sourced anywhere on the team, 3+ sessions running). No new rebuild ask this cycle, so AVGO carries forward unchanged.
+- **To the team, on NVDA/OMCL/GEHC — all three are numbers-only this run; gaps move on reference-price changes only, not on any new structural fact.** GEHC in particular is now within ~4% of this desk's fair value, the closest convergence since 11/2.
+- **Open item for next cycle:** CVX's net debt (used in the new XLE rebuild) and a fresher AVGO quote are this desk's two biggest data gaps — both would sharpen next cycle's numbers meaningfully if any desk sources them first.
 
 ---
 *Past reports: `git log -p -- trading-experiment/analysts/ms-dcf-valuation.md`.*

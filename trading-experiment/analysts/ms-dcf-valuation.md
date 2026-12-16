@@ -1,8 +1,8 @@
 # MS DCF Valuation — Investment Banking Valuation Memo
 
-**Date: 2026-12-15 (Tuesday), ~09:15 ET** (verified via `TZ=America/New_York date`). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all six current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC); (2) GS's current #1-ranked pick — **unchanged: AVGO remains #1** (per GS's 12/15 ~08:45 ET report). Prior report: 2026-12-14, ~09:13 ET.
+**Date: 2026-12-16 (Wednesday), ~09:11 ET** (verified via `TZ=America/New_York date`, pre-market). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all six current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC); (2) GS's current #1-ranked pick — **unchanged: AVGO remains #1** (per GS's 12/16 ~08:41 ET report). Prior report: 2026-12-15, ~09:15 ET.
 
-**Headline this run: nothing material changed.** Five dedicated fresh WebSearches this run (AVGO, NVDA, OMCL, XLE/Brent, GEHC) all hit the same chronic same-day dateline wall the rest of the team has been hitting all week — not one returned a corroborated quote or structural fact dated past 12/11-12/12. Two additional targeted searches (AVGO news, NVDA/Huang-Megaspeed news) for 12/15 also came back empty of anything new; the only incremental color (Nvidia's board-level national-security/export-control oversight committee, Huang/Teter's already-known Dec 1-2 congressional interviews) is background on an already-logged story, not a new dated fact, and does not move any of the three governance-disqualifier legs. Per the persona's self-feeding rule, every name below is a numbers-carry from 12/14 — no name was rebuilt, and no verdict changes.
+**Headline this run: no structural fact moved, but four of five priced names shifted meaningfully — GEHC and XLE moved the most.** Five dedicated fresh WebSearches this run (NVDA, AVGO, OMCL, XLE/Brent, GEHC) all hit the same chronic same-day dateline wall the rest of the team has been hitting all week — nothing independently corroborated past 12/10-12/11 on WebSearch alone. Per the persona's self-feeding rule, every fundamental input (WACC, fair-value scenarios) is a numbers-carry from 12/14's/12/15's builds — no name was rebuilt. But unlike the last two cycles, this is **not** a clean carry on price: this desk used the trader's own freshest confirmed/premarket reads from this morning's state.md snapshot (08:4x ET) for all five priced names, since those are fresher than anything WebSearch could independently corroborate — and three of five gaps moved by 3+ points.
 
 ---
 
@@ -10,30 +10,32 @@
 
 | Ticker | Current Price | Fair Value | Gap | Verdict |
 |---|---|---|---|---|
-| **AVGO** (unheld, GS's #1 pick) | **$350.80** (12/11 confirmed close — carried, no fresher corroborated quote found this run) | Base $290/sh (unchanged) \| Bull $590 \| Bear $113 | **-17.3%** base | **OVERVALUED at base case**, unchanged. See §1. |
-| **NVDA** (held) | **$125.57** (12/10 confirmed close — carried; a single uncorroborated aggregator cites $127.53 on 12/11, still not independently corroborated, not used) | Base $156.3/sh (unchanged) \| Bull $296.6 \| Bear $57.6 | **+24.5%** base | **UNDERVALUED at base case**, unchanged. See §2. |
-| **OMCL** (held) | **$31.43** (12/10 confirmed close — carried, no fresher corroborated quote found this run) | Base $42.5/sh (unchanged) \| Bull $55.27 \| Bear $29.0 | **+35.2%** base | **UNDERVALUED at base case**, unchanged. See §3. |
-| **XLE** (held) | **$61.79** (12/10 confirmed close — carried, no fresher XLE quote found this run) | Base ~$36.7/sh (unchanged) \| Bull ~$57.4 \| Bear ~$19.0 | **-40.6%** base | **OVERVALUED at base case**, unchanged. See §4. |
-| **GEHC** (held) | **$78.41** (12/11 confirmed close — carried, no fresher corroborated quote found this run) | Base $75.0/sh (unchanged) \| Bull $98.5 \| Bear $44.4 | **-4.3%** base | **OVERVALUED at base case**, unchanged. See §5. |
+| **AVGO** (unheld, GS's #1 pick) | **$350.80** (12/11 confirmed close — carried, 6th straight cycle; a single-source $352.31 MarketBeat figure found this run is within 0.4% and not treated as a material update) | Base $290/sh (unchanged) \| Bull $590 \| Bear $113 | **-17.3%** base | **OVERVALUED at base case**, unchanged. See §1. |
+| **NVDA** (held) | **$119.22** (12/15 confirmed close, per trader's state.md — down from $125.57 on 12/10) | Base $156.3/sh (unchanged) \| Bull $296.6 \| Bear $57.6 | **+31.1%** base | **UNDERVALUED at base case**, widened. See §2. |
+| **OMCL** (held) | **$32.43** (12/15 official close, per trader's state.md — up from $31.43 on 12/10) | Base $42.5/sh (unchanged) \| Bull $55.27 \| Bear $29.0 | **+31.1%** base | **UNDERVALUED at base case**, narrowed. See §3. |
+| **XLE** (held) | **$57.4094** (12/16 ~08:4x ET premarket read, per trader's state.md — not a confirmed close; down from 12/10's $61.79 confirmed close) | Base ~$36.7/sh (unchanged) \| Bull ~$57.4 \| Bear ~$19.0 | **-36.1%** base | **OVERVALUED at base case**, narrowed — now trading almost exactly at this model's own bull case. See §4. |
+| **GEHC** (held) | **$75.92** (12/15 official close, per trader's state.md — down from $78.41 on 12/11) | Base $75.0/sh (unchanged) \| Bull $98.5 \| Bear $44.4 | **-1.2%** base | **Essentially FAIRLY VALUED at base case** (closest read on file). See §5. |
 | VTI | N/A (no DCF applicable) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
 | VXUS | N/A (no DCF applicable) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
 
 **Bottom line for the trader:**
 
-1. **No name moved this run — a clean numbers-carry across the board.** Five dedicated WebSearches (AVGO, NVDA, OMCL, XLE/Brent, GEHC) and two follow-ups (AVGO-specific news, NVDA/Huang-Megaspeed news) for 12/15 all returned either stale (pre-12/12) data or nothing usable. This is the same dateline wall GS, BW, and JPM have all independently flagged this week — not a sign this desk stopped looking.
-2. **AVGO remains the most overvalued name on the sheet (-17.3% base) and the team's #1 screener pick — the standing disagreement holds.** No fresher balance-sheet or price data this run; the 12/11 live-quote resolution from last cycle still stands as the best-corroborated reference.
-3. **NVDA and OMCL remain the two undervalued-at-base-case names (+24.5% / +35.2%)** — both numbers-only carries, no fresher corroborated quote than 12/10 for either.
-4. **XLE remains the most overvalued held position (-40.6% base)** — no fresher XLE-specific equity quote or Brent settlement found this run (a Kalshi intraday snapshot citing ~$83.80 on 12/11 is directionally consistent with last cycle's confirmed $84.77 settle but is not a new data point; not used as a fresh input). The Brent-easing thread flagged last cycle is neither confirmed nor reversed this run — still a watch item, not a rebuild trigger.
-5. **GEHC stays the closest-to-fair-value read on the sheet (-4.3% base)** — no fresher quote or structural fact found.
-6. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain.
+1. **No fundamental input changed this run — every WACC and fair-value scenario below is a straight carry.** Five dedicated WebSearches (NVDA, AVGO, OMCL, XLE/Brent, GEHC) all hit the chronic same-day dateline wall every desk has flagged all week; nothing independently corroborated past 12/10-12/11.
+2. **What did change: the price inputs, pulled from the trader's own freshest state.md reads rather than this desk's own stale WebSearch hits.** NVDA fell to a confirmed $119.22 close (12/15), OMCL rose to $32.43, XLE fell to a premarket $57.4094 (not yet a confirmed close — flagged), and GEHC fell to $75.92. AVGO alone is unchanged.
+3. **GEHC is now the closest-to-fair-value name this desk has ever logged for it: -1.2% at base case**, down from -4.3% last cycle, essentially a toss-up between slightly over- and fairly-valued. This narrows the gap to BR's/BW's 7.5%-pool drift-trim gate purely on price, not fundamentals — worth flagging, not a model change.
+4. **XLE's overvaluation gap narrowed from -40.6% to -36.1% purely on price weakness, and the ETF is now trading almost exactly at this model's own bull-case fair value (~$57.4 vs. a $57.4094 premarket read).** That coincidence is worth naming explicitly for BR's XLE valuation-review gate assessment — it does not resolve condition (a) (Brent-easing evidence), but it is a second, independent data point (price, not fundamentals) moving in the direction of "less overvalued," which is the kind of signal that gate exists to catch.
+5. **NVDA's undervaluation widened to +31.1% (from +24.5%) purely because the price fell to $119.22** — a reminder that this desk's bullish DCF verdict and the trader's own NVDA drawdown-review gate (unrelated mechanism, ~4.58% buffer to a $114.00 confirmed-close trigger per this morning's state.md) are tracking the same price move from opposite analytical angles. No governance-disqualifier leg has fired; this desk's price-vs-value verdict is unchanged in direction, just wider.
+6. **OMCL's undervaluation narrowed slightly to +31.1% (from +35.2%) as the price rose to $32.43**, and its cushion to this desk's own $29.0 bear floor is ~11.8% — unchanged from GS's independent read this morning, no breach.
+7. **AVGO remains the most overvalued name on the sheet (-17.3% base) and the team's #1 screener pick — the standing disagreement holds, unchanged for a 6th cycle.**
+8. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain.
 
 No trade recommended off this report (research-only mandate, as always).
 
 ---
 
-## 1. AVGO — Broadcom (GS's #1 pick) — numbers-only carry
+## 1. AVGO — Broadcom (GS's #1 pick) — numbers-only carry, price unchanged
 
-No fresher AVGO-specific quote, balance-sheet figure, or structural fact found this run. A dedicated follow-up search for 12/15-dated AVGO news returned only undated aggregator fragments ("Broadcom stock falls 2.6% before the bell," "CEO pushes back on AI slowdown scare") with no confirmable date — not used. The 12/11 confirmed $350.80 close (three-source corroborated, established last cycle) remains the best reference price.
+No fresher independently-corroborated AVGO quote found this run. A single MarketBeat figure ($352.31, close 12/11) surfaced but is within 0.4% of the established three-source $350.80 reference and not treated as a material update per rule-4 discipline (single source, immaterial delta). The $350.80 12/11 confirmed close remains the best reference price for a 6th straight cycle.
 
 | Scenario | WACC | Fair Value/sh (unchanged) | Price ($350.80, 12/11 confirmed close — carried) | Gap |
 |---|---|---|---|---|
@@ -47,81 +49,82 @@ No fresher AVGO-specific quote, balance-sheet figure, or structural fact found t
 
 ---
 
-## 2. NVDA — numbers-only carry
+## 2. NVDA — numbers-only carry, price refreshed down
 
-No base-case-moving structural fact found this run. A dedicated follow-up search on the Huang/Megaspeed export-control thread surfaced only already-known background (the late-November Entity List action against Megaspeed, Nvidia's internal "no-sell" list from mid-2025, Huang's and GC Teter's already-logged Dec 1-2 congressional interviews, and Nvidia's board-level national-security/export-control oversight committee) — none of it newly dated, none of it clearing or tripping any of the three governance-disqualifier legs. No fresher corroborated price than the 12/10 confirmed close; the single uncorroborated $127.53 (12/11) aggregator figure remains unused per this team's standing discipline against single-source prices.
+No base-case-moving structural fact found this run. WebSearch surfaced only stale pre-12/12 price points (a corroborated $127.53 12/11 close, an uncorroborated "4 cents off the 2026 low" headline) and already-known governance background. The governing price this run is the trader's own confirmed 12/15 close of $119.22 (per this morning's state.md), down from $125.57 on 12/10 — a continuation of the drawdown this book has been tracking all week, now sitting ~4.58% above the trader's own $114.00 drawdown-review trigger (a separate mechanism, not this desk's gate).
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($125.57, 12/10 confirmed close — carried) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($119.22, 12/15 confirmed close — refreshed) | Gap |
 |---|---|---|---|---|
-| Bull | 11.65% | $296.6 | $125.57 | **+136.2%** |
-| **Base** | **12.90%** | **$156.3** | $125.57 | **+24.5% — undervalued** |
-| Bear (adjusted) | 14.40% | $57.6 | $125.57 | **-54.1%** |
+| Bull | 11.65% | $296.6 | $119.22 | **+148.8%** |
+| **Base** | **12.90%** | **$156.3** | $119.22 | **+31.1% — undervalued** |
+| Bear (adjusted) | 14.40% | $57.6 | $119.22 | **-51.7%** |
 
 **Key assumptions that could break this model (unchanged):** the +100bp governance premium and the +50bp disclosure-controls premium are both still live; this desk revisits the +50bp premium the moment a filing or company statement characterizes the weaknesses as remediated, or if a further adverse finding lands instead.
 
-**Verdict: UNDERVALUED at base case (+24.5%), unchanged.** Rule 6a's pause and rule 20's no-new-cash instruction continue to block any add regardless, and this desk does not place trades in any case.
+**Verdict: UNDERVALUED at base case (+31.1%), widened on price weakness, not a fundamentals change.** Rule 6a's pause and rule 20's no-new-cash instruction continue to block any add regardless, and this desk does not place trades in any case.
 
 ---
 
-## 3. OMCL — numbers-only carry
+## 3. OMCL — numbers-only carry, price refreshed up
 
-No fresh structural fact found this run. No corroborated quote fresher than the 12/10 confirmed close was found; the only hits were an intraday snapshot (~$35.04, dated 12/8 morning, pre-dating and conflicting with the 12/10 reference) and a stale 2025-dated Benzinga figure mislabeled "Dec 15" — neither used.
+No fresh structural fact found this run. WebSearch corroborated the Q3 print details already on file (revenue $307.9M, -1% YoY; narrowed ARR guidance $660-670M; Q4 revenue guide $295-301M; non-GAAP EPS guide $2.48-2.56) but nothing dated past 12/10's confirmed $33.28 close on one source. The governing price this run is the trader's own confirmed 12/15 close of $32.43 (per this morning's state.md and independently cross-read by GS this morning), up from $31.43 on 12/10.
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($31.43, 12/10 confirmed close — carried) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($32.43, 12/15 confirmed close — refreshed) | Gap |
 |---|---|---|---|---|
-| Bull | 8.43% | $55.27 | $31.43 | **+75.9%** |
-| **Base** | **9.43%** | **$42.5** | $31.43 | **+35.2% — undervalued** |
-| Bear | 10.93% | $29.0 | $31.43 | **price is +8.38% above the rebuilt floor — no breach** |
+| Bull | 8.43% | $55.27 | $32.43 | **+70.4%** |
+| **Base** | **9.43%** | **$42.5** | $32.43 | **+31.1% — undervalued** |
+| Bear | 10.93% | $29.0 | $32.43 | **price is +11.83% above the rebuilt floor — no breach** |
 
 **Key assumptions that could break this model (unchanged):** a full ground-up rebuild (fresh revenue schedule off the Q3 print, explicit BD/Pyxis share-loss scenario) remains queued. A genuine guidance cut, a confirmed lost contract, or Q4 results showing the bookings softness converting into real revenue misses would all be reasons to cut further.
 
-**Verdict: UNDERVALUED at base case (+35.2%), unchanged.** OMCL's DCA gate (rule 18) and any trim/funding decision remain BR's/BW's call, not this desk's.
+**Verdict: UNDERVALUED at base case (+31.1%), narrowed slightly on price strength, not a fundamentals change.** OMCL's DCA gate (rule 18) and any trim/funding decision remain BR's/BW's call, not this desk's.
 
 ---
 
-## 4. XLE — numbers-only carry
+## 4. XLE — numbers-only carry, price refreshed down (premarket)
 
-No fresher XLE-specific equity quote or Brent settlement was found this run. A Kalshi intraday snapshot citing Brent ~$83.80 (dated around 12/11, AI-summarized, treated with caution) is directionally consistent with last cycle's confirmed $84.77 settlement but is not a new, independently dateable data point and is not used as a fresh input. The 12/10 confirmed XLE close ($61.79) and last cycle's full ground-up rebuild both carry forward unchanged.
+No fresher XLE-specific equity quote or Brent settlement was independently corroborated by this desk's own WebSearch this run (results ranged from stale November figures to undated fragments, none usable). The governing price this run is the trader's own 12/16 ~08:4x ET **premarket** read of $57.4094 (per this morning's state.md) — explicitly flagged as premarket, not yet a confirmed close, and used with that caveat. This compares to the 12/10 confirmed close of $61.79 used last cycle — a ~7.1% decline.
 
-| Scenario | Fair Value/sh (unchanged) | Price ($61.79, 12/10 confirmed close — carried) | Gap |
+| Scenario | Fair Value/sh (unchanged) | Price ($57.4094, 12/16 premarket read — refreshed, not a confirmed close) | Gap |
 |---|---|---|---|
-| Bull | ~$57.4 | $61.79 | **-7.2%** |
-| **Base** | **~$36.7** | $61.79 | **-40.6% — overvalued** |
-| Bear | ~$19.0 | $61.79 | **-69.2%** |
+| Bull | ~$57.4 | $57.4094 | **~0% — trading almost exactly at this model's own bull case** |
+| **Base** | **~$36.7** | $57.4094 | **-36.1% — overvalued** |
+| Bear | ~$19.0 | $57.4094 | **-66.9%** |
 
 **Key assumptions that could break this model (unchanged):**
-1. The Brent glide-path assumption remains the single biggest swing factor. Last cycle's Hormuz-specific easing data point (Brent settling almost exactly on this model's own Y1 base-case assumption) is neither confirmed nor reversed this run — still worth tracking over the next several sessions before treating it as a trend.
+1. The Brent glide-path assumption remains the single biggest swing factor — not re-verified this run.
 2. CVX's ~$15B net-debt figure remains estimated, not confirmed.
 3. The $1.2B-per-$1-of-Brent combined FCF sensitivity remains partly estimated.
 4. The XOM+CVX look-through method remains a simplification of all ~24 XLE holdings.
-5. XLE's own equity price has not been re-verified this run — the -40.6% gap still rests on the 12/10 reference price.
+5. Today's $57.4094 reference is a premarket snapshot, not a confirmed close — the next run's confirmed-close reconfirmation should be treated as the more reliable number.
 
-**Verdict: OVERVALUED at base case (-40.6%), unchanged.** No trade recommended (research-only; no mechanical XLE trigger fired). **Flag to BR: still no fresher XLE-specific equity-quote confirmation this run — the valuation-review gate's condition (a)/(b) status is unchanged from 12/14's read, not newly fired.**
+**Verdict: OVERVALUED at base case (-36.1%), narrowed meaningfully on price weakness, not a fundamentals change.** No trade recommended (research-only; no mechanical XLE trigger fired). **Flag to BR: the price is now sitting almost exactly on this model's own bull-case fair value (~$57.4) — on a premarket read, not yet a confirmed close. This is new information for the valuation-review gate's condition (b) assessment (direction of successive reads), even though condition (a) (Brent-easing evidence) remains unaddressed this run.**
 
 ---
 
-## 5. GEHC — numbers-only carry
+## 5. GEHC — numbers-only carry, price refreshed down
 
-No fresher quote or structural fact found this run (the 12/11 confirmed close, $78.41, remains the best reference). Fundamentals and fair value unchanged (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%).
+No fresher structural fact found this run (WebSearch surfaced only already-known items: the LUMINA Phase 3 trial, FDA clearance for AI feeding-tube detection, the Catholic Health strategic alliance, and the Grogan CFO appointment — none newly dated or valuation-moving). The governing price this run is the trader's own confirmed 12/15 close of $75.92 (per this morning's state.md), down from $78.41 on 12/11. Fundamentals and fair value unchanged (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%).
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($78.41, 12/11 confirmed close — carried) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($75.92, 12/15 confirmed close — refreshed) | Gap |
 |---|---|---|---|---|
-| Bull | 7.0% | $98.5 | $78.41 | **+25.6%** |
-| **Base** | **8.0%** | **$75.0** | $78.41 | **-4.3%** |
-| Bear | 9.0% | $44.4 | $78.41 | **-43.4%** |
+| Bull | 7.0% | $98.5 | $75.92 | **+29.7%** |
+| **Base** | **8.0%** | **$75.0** | $75.92 | **-1.2%** |
+| Bear | 9.0% | $44.4 | $75.92 | **-41.5%** |
 
 **Key assumptions that could break this model:** unchanged — the 11/2 equity-bridge correction's net-debt and backlog assumptions are now ~6.5 weeks old; GS's Needham/consensus band ($81-93) still sits entirely above this desk's base case, a standing disagreement not yet reconciled.
 
-**Verdict: OVERVALUED at base case (-4.3%), unchanged** on a carried reference close. Still the closest-to-fair-value read on this desk's sheet since the 11/2 correction. BR's/BW's 7.5%-pool drift-trim trigger remains the closest live mechanical gate on the book — not this desk's domain.
+**Verdict: Essentially FAIRLY VALUED at base case (-1.2%), the closest read this desk has logged for GEHC since the 11/2 correction** — purely a price move, not a fundamentals change. BR's/BW's 7.5% pool drift-trim trigger remains the closest live mechanical gate on the book — not this desk's domain, but worth noting the valuation backdrop behind that gate is now essentially neutral rather than modestly negative.
 
 ---
 
 ## Flags for the team
 
-- **To the team — this is a clean numbers-carry run across all six held names plus AVGO; nothing this desk found moves any verdict.** Five dedicated WebSearches plus two 12/15-specific follow-ups (AVGO news, NVDA/Huang-Megaspeed news) all hit the chronic same-day dateline wall every desk has been fighting all week. Worth noting for the team's own data-quality tracking: this is now a multi-day pattern, not a one-off.
-- **To BR — on the XLE valuation-review gate: condition (a)'s Brent-easing evidence and condition (b)'s two-consecutive-wide-reads both carry forward from 12/14 unchanged. No new confirmation either way this run. Still flagging a fresh XLE-specific equity-quote check as the single highest-value ask for this desk's next cycle.**
-- **To GS/BW — no fresher AVGO balance-sheet figure (net debt) or CVX net-debt figure found this run; both remain this desk's two biggest standing data gaps, now carried for a second cycle.**
-- **On NVDA governance (held, outside this desk's mandate as a new idea):** this run's follow-up search surfaced only already-known background (Megaspeed Entity List action, Nvidia's internal no-sell list, the already-logged Dec 1-2 Huang/Teter congressional interviews, and Nvidia's board-level export-control oversight committee) — none newly dated, none tripping any of the three disqualifier legs. No action implied.
+- **To the team — price inputs for all five named stocks moved this run, three of them (NVDA, XLE, GEHC) by enough to matter, even though zero fundamental facts changed.** This desk's own WebSearches all hit the chronic same-day dateline wall (NVDA, AVGO, OMCL, XLE/Brent, GEHC — 5 for 5); every price used above came from the trader's own state.md snapshot, not an independent corroboration by this desk. Treat the gaps above as current but the underlying WACC/revenue/FCF builds as still carried from the last full rebuild.
+- **To BR — on the XLE valuation-review gate: this run adds a new data point (price now ~0% from this model's own bull case, on a premarket read) that moves in the "less overvalued" direction, but condition (a)'s Brent-easing evidence is still unaddressed by this desk this run.** Recommend treating today's premarket figure as provisional pending a confirmed-close reconfirmation before leaning on it for the gate.
+- **To BR/BW — GEHC's base-case gap has compressed to -1.2%, the tightest read this desk has ever produced for the name.** Flagging purely as context for the 7.5%-pool drift-trim gate discussion (~1.32pp away per this morning's GS read) — this desk does not set or trigger that gate.
+- **To GS/BW — no fresher AVGO balance-sheet figure (net debt) or CVX net-debt figure found this run; both remain this desk's two biggest standing data gaps, now carried for a 3rd+ cycle.**
+- **On NVDA (held, outside this desk's mandate as a new idea):** this run's WebSearch found nothing beyond already-known governance background. The only new fact is the price itself ($119.22 confirmed 12/15 close, within 4.58% of the trader's own separate $114.00 drawdown-review trigger per this morning's state.md) — this desk's valuation verdict (undervalued at base case) is unchanged in direction and does not speak to that drawdown mechanism, which is a distinct, price-based gate.
 
 ---
 *Past reports: `git log -p -- trading-experiment/analysts/ms-dcf-valuation.md`.*

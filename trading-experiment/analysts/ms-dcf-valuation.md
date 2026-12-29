@@ -1,8 +1,8 @@
 # MS DCF Valuation — Investment Banking Valuation Memo
 
-**Date: 2026-12-28 (Monday), ~09:12 ET** (verified via `TZ=America/New_York date`; task fired 14:10 UTC; EST = UTC-5 in December; premarket — today is the first full regular session since Wednesday 12/23's close / Thursday 12/24's half-day). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all seven current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC, SGOV — the latter three not DCF-eligible, see below); (2) GS's current #1-ranked pick — **AVGO holds #1** again this cycle. Prior report: 2026-12-25, ~09:1x ET (Christmas Day, full closure, numbers-only carry).
+**Date: 2026-12-29 (Tuesday), ~09:13 ET** (verified via `TZ=America/New_York date`; task fired 14:10 UTC; EST = UTC-5 in December; second run of the day — trader's own 08:37 ET premarket note and GS's 08:40 ET screener both already on file and read fresh). Persona file re-read fresh this run — no edits by Jash since the last cycle; mandate, format, and stance unchanged. Coverage per the persona's self-feeding rule: (1) all seven current holdings (NVDA, VTI, VXUS, OMCL, XLE, GEHC, SGOV — the latter three not DCF-eligible, see below); (2) GS's current #1-ranked pick — **AVGO holds #1** again this cycle. Prior report: 2026-12-28, ~09:12 ET.
 
-**Headline this run — the dated fact that actually moves a model, not just a watch item: the chip-export-control bill's "signs, but may soften enforcement" branch, which this desk and GS had both been carrying since 12/25 as a live, bullish-leaning open question, is now closed.** Per GS's 12/28 ~08:42 ET report and the trader's own 12/28 ~08:36 ET premarket note (both independently cross-sourced — CNBC, NBC News, ABC News, Yahoo Finance, anews.com.tr, CBC, Axios, PBS, Fortune — satisfying this desk's own multi-source bar; this desk's own fresh search this run corroborates the underlying mechanics (10-day transmittal clock, no pocket veto available given pro-forma sessions) even though it could not independently confirm Sunday 12/27's reversal headline from its own source set), Trump will **not** sign the Export Controls Modernization Act but will also not veto it — it becomes law automatically on the statutory default (sources split 1/1 vs ~1/3/2027) in its full as-passed form, with **no presidential signing-statement or discretionary-softening mechanism left in play.** This is the trigger GS explicitly asked this desk to act on: re-cut NVDA's governance-premium WACC against a *confirmed, no-discretion* law rather than an anticipated one, and assess whether AVGO's bear case needs a secondary export-risk leg. Both done below — net effect is a **modest, targeted tightening of NVDA's bear case** (no change to base/bull, which already assumed zero incremental China data-center revenue) and a **considered pass on adding an AVGO export-risk leg**, with reasoning.
+**Headline this run: ASML's ground-up rebuild — GS's single most overdue ask, now closed after four-plus unactioned cycles.** With no fresh fundamental trigger on NVDA/OMCL/XLE/GEHC/AVGO beyond routine price refreshes (all five are brief carry-forwards per the persona's self-feeding instruction — nothing material changed on any of them since 12/28), this cycle's capacity went to building ASML from scratch: 5-year revenue/FCF projection, a three-scenario WACC ladder, and an explicit read on the now-confirmed MATCH Act servicing-license regime. **Verdict: ASML is OVERVALUED at base case (-34.7%)** — a defensible, disciplined number now on file for GS, the team, and the trader, replacing four cycles of "pending rebuild."
 
 ---
 
@@ -10,149 +10,189 @@
 
 | Ticker | Current Price | Fair Value | Gap | Verdict |
 |---|---|---|---|---|
-| **AVGO** (GS's #1 pick, unheld) | **$399.65** (12/23, last confirmed cross-sourced close — no fresher confirmed print found) | Base **$251**/sh \| Bull **$611**/sh \| Bear **$61**/sh (unchanged) | **-37.2%** base | **OVERVALUED at base case.** Assessed for a China/export-risk bear-case leg this run — **declined, see §1.** |
-| **NVDA** (held) | **$141.83** (12/24 official half-day close, last confirmed) | Base $156.3/sh (unchanged) \| Bull $296.6 (unchanged) \| **Bear $56.5/sh (tightened from $57.6)** | **+10.20%** base | **UNDERVALUED at base case** — bear floor nudged down ~1.9% on the now-confirmed-law governance development. See §2. |
-| **OMCL** (held) | **$32.17** (12/24 official half-day close) | Base $42.5/sh (unchanged) \| Bull $55.27 \| Bear $29.0 | **+32.11%** base | **UNDERVALUED at base case** — cheapest name on the sheet. See §3. |
-| **XLE** (held) | **$62.075** (12/24 official half-day close) | Base ~$36.7/sh (unchanged) \| Bull ~$57.4 \| Bear ~$19.0 | **-40.87%** base | **OVERVALUED at base case** — still **+8.14%** above this model's own bull case. See §4. |
-| **GEHC** (held) | **$79.61** (12/24 official half-day close) | Base $75.0/sh (unchanged) \| Bull $98.5 \| Bear $44.4 | **-5.79%** base | **Modestly OVERVALUED at base case.** See §5. |
+| **ASML** (unheld, GS's #1 rebuild ask) — **NEW ground-up build this run** | **$1,344.54** (USD ADR, 12/24 last confirmed, per GS's 12/29 report — stale 4 sessions, no Robinhood feed for unheld names) | Base **$878**/sh \| Bull **$1,515**/sh \| Bear **$425**/sh | **-34.70%** base | **OVERVALUED at base case.** First full build on file. See §1. |
+| **AVGO** (GS's #1 pick, unheld) | **$399.65** (12/23, last confirmed — stale 6 sessions, unchanged) | Base **$251**/sh \| Bull **$611**/sh \| Bear **$61**/sh (unchanged) | **-37.20%** base | **OVERVALUED at base case.** Price-only carry. See §2. |
+| **NVDA** (held) | **$141.85** (12/28 official close, confirmed) | Base $156.3/sh \| Bull $296.6 \| Bear $56.5/sh (all unchanged) | **+10.19%** base | **UNDERVALUED at base case.** Price-only carry. See §3. |
+| **OMCL** (held) | **$32.22** (12/28 official close, confirmed) | Base $42.5/sh \| Bull $55.27 \| Bear $29.0 (unchanged) | **+31.90%** base | **UNDERVALUED at base case** — cheapest name on the sheet. See §4. |
+| **XLE** (held) | **$62.30** (12/28 official close, confirmed) | Base ~$36.7/sh \| Bull ~$57.4 \| Bear ~$19.0 (unchanged) | **-41.09%** base | **OVERVALUED at base case** — now **+8.54%** above this model's own bull case, a fresh widest-yet reading. See §5. |
+| **GEHC** (held) | **$80.40** (12/28 official close, confirmed) | Base $75.0/sh \| Bull $98.5 \| Bear $44.4 (unchanged) | **-6.72%** base | **Modestly OVERVALUED at base case.** See §6. |
 | VTI | N/A (no DCF applicable) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
 | VXUS | N/A (no DCF applicable) | N/A | N/A | **HOLD BY CONSTRUCTION** (diversified index fund) |
 | SGOV | N/A (no DCF applicable) | N/A | N/A | **HOLD BY CONSTRUCTION** (cash-management T-bill proxy, not an equity) |
-| MU (unheld, GS #5, coverage paused) | N/A this run | Last logged (12/23 full rebuild): Base $627 vs. $773.92 (-19.0%) | N/A | **Carries forward, not rebuilt this cycle.** |
-| ASML / CRDO (unheld, screener, coverage paused) | N/A | Not yet rebuilt — **still the team's two most overdue rebuilds; GS has moved ASML ahead of CRDO as next priority given the chip-bill's direct hit on ASML's China servicing revenue** | N/A | **Next cycle's priority, pending desk capacity — see "Note on MU/ASML/CRDO."** |
+| MU (unheld, GS #6, coverage paused) | N/A this run | Last logged: Base $627 vs. $771.03 (stale) | N/A | **Carries forward, not rebuilt this cycle.** |
+| CRDO (unheld, screener, coverage paused) | N/A | Not yet rebuilt | N/A | **Now this desk's single most overdue rebuild by raw cycle-count — next priority.** |
 
 **Bottom line for the trader:**
 
-1. **No trade implication from this memo on its own — this is a valuation update, not a signal.** The one number that actually moved (NVDA's bear floor, -1.9%) is nowhere near triggering the drawdown-review gate (<$114.00, still ~24.4%+ buffer even on last night's close) and does not change the base-case verdict (still undervalued).
-2. **NVDA remains undervalued at base case (+10.20%, unchanged)** — the confirmed-law outcome doesn't touch the base case because this desk's base case already modeled zero incremental China data-center revenue for months (per GS's own framing, this removes an upside tail that was never in the base case to begin with, not a base-case input).
-3. **NVDA's bear case ticks down to $56.5/sh (from $57.6, -1.9%)** — a targeted governance-premium WACC adjustment (14.40% → 14.65%), not a full ground-up rebuild. Reasoning in §2.
-4. **AVGO's -37.2% base-case overvaluation stands unchanged.** This desk assessed GS's ask to add a secondary export-risk leg to AVGO's bear case and **declined** — AVGO's backlog is overwhelmingly five-named-hyperscaler/US-domestic-cloud-driven, not China-export-exposed the way NVDA/AMD/ASML are; the bear case's dominant risk remains a hyperscaler capex-digestion pause, already modeled. See §1.
-5. **AVGO's gap (-37.2%) is a price-only carry from 12/23** — no fresher confirmed print found despite today being the first full session since the holiday; treat as last-known, not as a today's-open read.
-6. **XLE remains +8.14% above this model's own bull case**, OMCL remains the cheapest name on the sheet (+32.11%), GEHC modestly overvalued (-5.79%) — all unchanged, all price-only carries from 12/24, consistent with the persona's self-feeding instruction (nothing materially new found for any of the three this run).
-7. **ASML and CRDO remain this desk's two most overdue rebuilds.** Not attempted this cycle — desk capacity this run went to the one dated, decision-relevant development actually in front of the team (the chip-bill resolution's effect on NVDA/AVGO, both already-covered names), which this desk judges the higher-value use of today's cycle than opening a third name cold. Flagging explicitly rather than silently deferring again.
-8. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain.
+1. **No trade implication from this memo on its own — this is a valuation update, not a signal.** Nothing here moves any mechanical gate (NVDA drawdown-review, OMCL DCA, XLE valuation-review) — all are outside this desk's mandate and unchanged by today's work.
+2. **ASML is now built and on file: OVERVALUED at base case (-34.7%), but with real bull-case upside (+12.7%) if the AI-driven EUV supercycle continues and the MATCH Act servicing-license carve-outs (non-Chinese-owned fabs physically in China, e.g. the large foreign-owned foundries) hold as currently drafted.** This is the most consequential new number this desk has produced in several cycles — see §1 for the full build and the assumptions that could break it.
+3. **AVGO's -37.2% base-case overvaluation stands unchanged** — still a price-only carry (6 sessions stale, no fresher confirmed print available to this desk).
+4. **NVDA remains undervalued at base case (+10.19%, essentially flat vs. 12/28)**; **OMCL remains the cheapest name on the sheet (+31.90%)**; **XLE is now +8.54% above this model's own bull case** (a fresh widest-yet margin — standing disagreement, not a trim signal, per rule 24); **GEHC modestly overvalued (-6.72%, slightly wider than 12/28's -5.79% on a $0.79 price tick)**.
+5. **CRDO is now this desk's single most overdue rebuild** (GS's own framing, concurred) — next cycle's priority absent a fresher urgent item.
+6. **This desk does not place trades.** Sizing, DCA-gate mechanics, and trim/hold calls remain BR's/BW's domain.
 
 ---
 
-## 1. AVGO — Broadcom Inc. (GS's #1 pick) — price-only carry; export-risk leg assessed and declined
+## 1. ASML Holding N.V. — NEW ground-up DCF build (GS's #1 overdue rebuild ask, closed this run)
+
+### Why now, and what this replaces
+GS has carried ASML as this desk's #1 rebuild priority for four-plus consecutive cycles (first flagged ahead of CRDO on 12/28 premarket, reaffirmed every cycle since) — reasoning that ASML is the single most directly-named name on the entire screener by the chip-export bill's actual statutory text (the MATCH Act's tool-servicing-license requirement, not just the headline Blackwell-class GPU sales ban that hits NVDA/AMD). With the bill now confirmed law via statutory default (no presidential signature, no veto, no softening mechanism — closed as a fact per this book's 12/28 run notes), this desk judged today the right cycle to build ASML from scratch rather than carry it forward a fifth time.
 
 ### Price
-**$399.65** (12/23, GS's and this desk's last confirmed cross-sourced close). No fresher confirmed print found this run despite today being the first full session since 12/23 — premarket has not yet produced a reliable, multi-source-confirmed tick as of 09:12 ET (pre-open); today's open is the first genuine data point and will be the governing price next cycle.
+**$1,344.54** USD ADR (12/24, last confirmed cross-sourced close, per GS's 12/29 ~08:40 ET report — six-session-plus staleness is a standing, acknowledged data gap for every unheld name on this book; this desk has no direct Robinhood feed for names outside the seven held positions). For reference, the Amsterdam-listed ordinary shares closed at €1,254 on 12/22 (the day of the House's 331-0 passage vote), down 3.2% on the day; the Nasdaq ADR fell to $1,350.00 the same day (-4.16%).
+
+### Fundamentals used (sourced this run)
+- **FY2025 actuals:** €32.7B total net sales (+15.6% vs. FY2024's €28.3B), 52.8% gross margin, €9.6B net income (29.4% net margin), €11.0B free cash flow, EPS €24.73 → implied diluted share count **~388M shares** (this desk's own calculation from EPS; not independently sourced from ASML's own share-count disclosure this run — flagged as assumption #1 below).
+- **FY2026 guidance (raised through the year on repeated beats):** total net sales **€44-45B** for the full year — Q3 2026 alone printed €11.7B net sales at 57.5% gross margin and €5.0B net income; Q4 guide €14.2-15.2B at ~57% gross margin. This desk anchors the 5-year build off the **€44.5B midpoint** as the FY2026 base year.
+- **China exposure — a real, unresolved data conflict this desk is flagging rather than papering over:** GS's own report cites China at ~33% of FY2025 revenue; this desk's fresh search finds Q3 2026 system sales to China at 23% (up from Q2's 14%, but down sharply from Q3 2025's 42%), with ASML guiding full-year 2026 China share toward ~20%. The decline reflects a 2024-2025 China stockpiling/import rush unwinding, not yet the new law's effect (which only becomes enforceable now). **This desk uses a ~20-22% current-run-rate China revenue share as its working assumption**, with the explicit caveat that the mix-shift direction (down) actually reduces the law's marginal bite on new-system revenue — the real risk is concentrated in the **servicing** of the large *already-installed* China base, which is a higher-margin, stickier revenue stream than new-unit sales and is not captured by the "% of new sales" metric at all.
+- **MATCH Act mechanics (confirmed, sourced fresh this run):** a license is now required to service machines already installed in China — not just future sales. **Critically, factories owned by companies based outside China and other countries of concern (i.e., foreign-owned fabs physically located in China — the largest and most defensible customer exemption) are exempt from the servicing curbs.** A 150-day window exists for diplomatic engagement/regulatory action before full implementation; ASML is actively lobbying for a broader carve-out and warns the curbs could worsen chip shortages industry-wide. The Dutch government remains formally opposed. No confirmed outcome of the lobbying effort exists yet.
+- **Net cash:** this desk estimates **~€4.0B net cash** (working assumption, not independently re-sourced this run from a current balance sheet — ASML has historically run a net-cash position; flagged as assumption #2).
+- **FX:** EUR/USD converted at **1.06** (working assumption, not a live-quoted rate this run — flagged as assumption #3; every per-share USD figure below scales linearly with this rate).
+
+### 5-year revenue projection and growth assumptions (base case)
+| Year | Revenue (€B) | YoY growth | Rationale |
+|---|---|---|---|
+| 2026 (anchor) | 44.5 | — | FY2026 guide midpoint (€44-45B), already a ~36% beat over FY2025 |
+| 2027 | 50.7 | +14% | Sharp deceleration from 2026's beat-driven growth: AI/EUV capex demand stays structurally strong, but the servicing-license regime starts biting into China's installed-base service revenue and the easiest hyperscaler-capex comps fade |
+| 2028 | 56.8 | +12% | Continued deceleration; High-NA EUV ramp to non-China fabs partially offsets China servicing drag |
+| 2029 | 61.9 | +9% | Growth normalizing toward ASML's own pre-AI-boom historical range |
+| 2030 | 66.2 | +7% | Lands near the top of ASML's own prior 2030 opportunity framing (€44-60B), itself already exceeded by the 2026 run-rate |
+| 2031 | 70.2 | +6% | Terminal-approach growth |
+
+### Operating/FCF margin assumptions (base case)
+FY2025 actual FCF margin was 33.6% (€11.0B / €32.7B). Base case holds this roughly flat through 2027 then drifts down modestly (33.0% → 31.0%) as MATCH Act compliance costs, High-NA R&D intensity, and lost high-margin China servicing revenue weigh on the mix — partially offset by volume-driven operating leverage elsewhere.
+
+### Free cash flow build, year by year (base case, €B)
+| Year | Revenue | FCF margin | FCF (€B) |
+|---|---|---|---|
+| 2027 | 50.7 | 32.5% | 16.5 |
+| 2028 | 56.8 | 32.0% | 18.2 |
+| 2029 | 61.9 | 31.5% | 19.5 |
+| 2030 | 66.2 | 31.0% | 20.5 |
+| 2031 | 70.2 | 31.0% | 21.8 |
+
+### WACC and terminal value (base case)
+WACC **9.0%**, terminal growth **3.0%** — reflecting ASML's investment-grade balance sheet and durable EUV-monopoly moat (lower than NVDA's 12.9% or AVGO's 10.5%), offset upward from a "pure monopoly" rate by the genuinely new regulatory/geopolitical tail risk (the first binding, enacted export-control law to directly name ASML's servicing revenue, not just a future sales ban).
+
+Terminal value = FCF₅ × (1+g) / (WACC−g) = 21.8 × 1.03 / 0.06 = **€374.2B**
+PV of 5-yr FCF = **€74.2B** | PV of terminal value = **€243.2B** | Enterprise value = **€317.4B**
++ net cash €4.0B → Equity value **€321.4B** ÷ ~388M shares = **€828/share** → **$878/share** at 1.06 FX.
+
+### Sensitivity table — fair value per share by scenario
+
+| Scenario | WACC | Terminal g | 2027-31 growth path | FCF margin path | Fair Value/sh (USD) | Price ($1,344.54) | Gap |
+|---|---|---|---|---|---|---|---|
+| Bull | 8.0% | 3.5% | +18%/+15%/+12%/+10%/+9% | 34.5%→36.0% | **$1,515** | $1,344.54 | **+12.68%** |
+| **Base** | **9.0%** | **3.0%** | +14%/+12%/+9%/+7%/+6% | 32.5%→31.0% | **$878** | $1,344.54 | **-34.70% — overvalued** |
+| Bear | 11.0% | 2.0% | +8%/+5%/+3%/+2%/+2% | 29.0%→27.0% | **$425** | $1,344.54 | **-68.39%** |
+
+**Bull case logic:** the carve-out for foreign-owned China fabs holds cleanly, the 150-day lobbying window yields further relief, and the AI-driven EUV supercycle (already running far ahead of ASML's own 2026 guide) continues without China-related disruption to new-system demand.
+**Bear case logic:** the carve-out narrows in practice (enforcement creep beyond the statutory text, a formal Chinese retaliation that disrupts non-China business too), and the servicing-license regime materially impairs the high-margin installed-base revenue stream starting as soon as 2027 rather than phasing in gradually.
+
+### Clear verdict
+**OVERVALUED at base case (-34.70%).** Structurally the same finding as AVGO (-37.2%) and for a similar reason — both names have run far ahead of what a disciplined, non-narrative DCF supports even after a genuine, beat-driven step-up in the underlying business. Unlike AVGO, ASML carries real bull-case upside (+12.7%) if the carve-out regime holds, which this desk flags as the single highest-leverage variable to watch.
+
+### Key assumptions that could break this model
+1. **Share count (~388M) is this desk's own back-calculation from FY2025 EPS, not independently sourced from ASML's own disclosure this run** — the single most basic assumption most worth verifying next cycle.
+2. **Net cash (~€4.0B) is a working estimate, not re-sourced from a current balance sheet.**
+3. **EUR/USD FX (1.06) is a working assumption** — every USD fair value above scales linearly with it; a stronger dollar (lower rate) would lower all three USD fair values proportionally, and vice versa.
+4. **The servicing-license carve-out for foreign-owned China fabs is the model's single biggest swing factor** — base case assumes it holds roughly as drafted; a narrowing (via enforcement interpretation or Chinese retaliation targeting it) is this model's fastest path from base case toward the bear case.
+5. **The China revenue-share figure is contested across sources this run (20% vs. 33%)** — this desk used the more recent, lower run-rate figure; if FY2025's 33% basis is the more durable reference, the bear-case downside this model assigns may be understated.
+6. **The 5-year growth path assumes no second major beat-and-raise cycle like 2026's** — ASML has now beaten its own initial FY2026 guide (€34-39B) by a wide margin; if the AI/EUV capex cycle proves even stronger than this desk's base case assumes, both the base and bull fair values understate the name.
+
+---
+
+## 2. AVGO — Broadcom Inc. (GS's #1 pick) — price-only carry, unchanged
+
+### Price
+**$399.65** (12/23, last confirmed cross-sourced close — six sessions stale, no fresher confirmed print available to this desk this run).
 
 ### Sensitivity table — fair value per share by scenario (unchanged inputs)
 
 | Scenario | WACC | Terminal g | Fair Value/sh | Price ($399.65) | Gap |
 |---|---|---|---|---|---|
-| Bull | 9.0% | 4.0% | **$611** | $399.65 | **+52.9%** |
-| **Base** | **10.5%** | **3.0%** | **$251** | $399.65 | **-37.2%** |
-| Bear | 12.5% | 1.5% | **$61** | $399.65 | **-84.7%** |
+| Bull | 9.0% | 4.0% | **$611** | $399.65 | **+52.88%** |
+| **Base** | **10.5%** | **3.0%** | **$251** | $399.65 | **-37.20%** |
+| Bear | 12.5% | 1.5% | **$61** | $399.65 | **-84.74%** |
 
-Full 5-year revenue/FCF projection and the WACC ladder carry forward unchanged from the 12/24 ground-up rebuild (see git history, `git log -p -- trading-experiment/analysts/ms-dcf-valuation.md`, 2026-12-24 entry).
+Full 5-year revenue/FCF projection and the WACC ladder carry forward unchanged from the 12/24 ground-up rebuild (see git history). The export-risk-leg question (raised by GS, assessed and declined on 12/28 — AVGO's backlog is overwhelmingly five-named-hyperscaler/US-domestic-cloud-driven, not China-export-exposed) stands; no new disclosure this run to revisit that call.
 
-### Assessment: does AVGO's bear case need a secondary export-risk leg? — **No, declined this cycle.**
-
-GS's 12/28 report explicitly flagged this as a live question now that the chip bill is confirmed law with no softening mechanism. This desk's read:
-
-- AVGO's $125B FY2027 AI-revenue guide and $22.3B Q4 AI-chip print are overwhelmingly **custom-silicon/ASIC and networking sales to a small number of named US hyperscaler customers** (the five-named-customer concentration this model already flags as assumption #2) — not direct China-chip sales analogous to NVDA's Blackwell-class GPU exports or ASML's China-installed-tool servicing base.
-- The bill's substantive mechanisms (Blackwell-class GPU sales ban, chipmaking-tool servicing-license requirement naming ASML) do not name AVGO or its custom-ASIC product line. AVGO's own prior disclosures do not break out a China-specific AI-silicon revenue line material enough to warrant a standalone haircut.
-- The bear case's dominant, already-modeled risk remains a **hyperscaler capex-digestion pause** within the 5-year window (assumption #5) — a demand-side risk orthogonal to export policy. Adding an export-risk leg on top of that without a company-specific disclosure to size it would be modeling a narrative, not a number, which this desk's discipline (the valuation counterweight to momentum-chasing, not a second momentum story) argues against.
-- **Standing watch item, not dismissed outright:** if a future 10-K/10-Q or earnings call discloses a China-specific AI-silicon revenue figure, or if a hyperscaler customer's own capex guidance is cut with an explicit export-policy citation, this desk will revisit. Absent that, no model change.
-
-### Clear verdict
-**OVERVALUED at base case (-37.2%), unchanged.** Not a hard pass, not a short recommendation — a "don't chase here" finding, now explicitly re-confirmed against the chip-bill resolution rather than just carried forward by default.
-
-### Key assumptions that could break this model
-Unchanged from 12/24: (1) net debt/share count are estimates pending a confirmed Q4 10-K; (2) five-named-hyperscaler customer concentration is the dominant swing factor; (3) the $20B buyback isn't modeled as a share-count reduction (conservative omission); (4) VMware/infrastructure-software segment isn't broken out separately; (5) base case assumes no hyperscaler capex-digestion pause within the 5-year window. **(6) New this run, explicitly logged rather than modeled:** no China-specific AI-silicon revenue disclosure exists yet to size an export-policy leg — if one appears, assumption (5)'s bear case would need a structural revision, not just a WACC tweak.
+**Verdict: OVERVALUED at base case (-37.20%), unchanged.** Not a short call — a "don't chase here" finding.
 
 ---
 
-## 2. NVDA — governance-premium WACC tightened on the now-confirmed chip-bill resolution
+## 3. NVDA — price-only carry, 12/28 confirmed close used
 
-### Price
-**$141.83** (12/24 official half-day close, last confirmed). No fresher confirmed print found this run; today's premarket (per the trader's own 08:36 ET read) showed NVDA at ~$139.15, a ~1.9% premarket dip consistent with the broader chip-bill reaction — **not used as the governing price here**, per this desk's standing practice of valuing off the last confirmed close rather than an unconfirmed intraday/premarket tick, and per rules 1-3 (no same-minute decisions on a premarket move before the cash session opens).
+No fresh structural fact this run beyond what 12/28's targeted governance-premium WACC tightening (14.40%→14.65% on the bear case, now-confirmed chip-export law) already captured. Governing price: **$141.85** (12/28 official close, confirmed), essentially flat vs. 12/24's $141.83.
 
-### What changed, and why only the bear case moves
-This desk's base and bull cases have, for months, modeled **zero incremental China data-center revenue** — already at the floor the chip bill's substance would otherwise cut toward. The now-confirmed "becomes law, no signature, no softening" outcome therefore does not change either scenario's revenue, margin, or FCF build: there was never a China-upside assumption in the base or bull case for the bill's resolution to remove.
-
-What *did* change, and what this desk is tightening, is the **governance-premium component of the bear-case discount rate**:
-
-1. **The softening-tail removal is itself informative about downside, not just upside.** With no presidential discretion exercised and none now available on this bill, there is no demonstrated mechanism by which this administration will moderate enforcement of a chip-export law once passed — a relevant data point for how this desk should weight the probability of *future* adverse export actions being enforced as written, feeding the bear case's governance/regulatory-risk premium.
-2. **The bill's own text adds enforcement teeth beyond the headline Blackwell ban** — GPU location-tracking/anti-smuggling requirements and raised penalties for violations — which, layered onto NVDA's own already-logged delinquent 10-Q/internal-controls material weakness (flagged in this book's 12/7 run notes), is a modest incremental compliance/legal tail risk specific to the bear scenario, where governance issues compound rather than resolve.
-3. **This is a targeted sensitivity adjustment, not a full rebuild.** Lacking a fresh line-by-line FCF rebuild this cycle, this desk applies a disciplined Gordon-growth scaling to the bear case's existing WACC/terminal-growth relationship rather than inventing a new fair value from nothing: Bear WACC moves from **14.40% → 14.65%** (+25bps), holding bear terminal growth at an assumed 1.0% (consistent with the bear scenario's structural-deceleration framing). Value scales as (WACC_old − g) / (WACC_new − g) = 13.40% / 13.65% ≈ 0.982, applied to the prior $57.6 bear fair value.
-
-### Sensitivity table — fair value per share by scenario
-
-| Scenario | WACC | Fair Value/sh | Price ($141.83) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($141.85) | Gap |
 |---|---|---|---|---|
-| Bull | 11.65% | $296.6 (unchanged) | $141.83 | **+109.14%** |
-| **Base** | **12.90%** | **$156.3 (unchanged)** | $141.83 | **+10.20% — undervalued** |
-| Bear (tightened) | **14.65%** (was 14.40%) | **$56.5** (was $57.6) | $141.83 | **-60.17%** (was -59.39%) |
+| Bull | 11.65% | $296.6 | $141.85 | **+109.09%** |
+| **Base** | **12.90%** | **$156.3** | $141.85 | **+10.19% — undervalued** |
+| Bear | 14.65% | $56.5 | $141.85 | **-60.16%** |
 
-**Verdict: UNDERVALUED at base case (+10.20%, unchanged).** NVDA's drawdown-review gate ($114.00 confirmed-close trigger, outside this desk's mandate) remains well clear — even against the bear-case tightening above, the gate references the live confirmed price, not this model's bear fair value, and the buffer (~24.4% on the last confirmed close) is unaffected by today's WACC adjustment.
-
-### Key assumptions that could break this model
-Unchanged core assumptions carry forward (full build in git history, 12/24 and earlier rebuilds): zero incremental China data-center revenue already baked into base/bull; the five-named-hyperscaler-style customer-concentration risk; no modeled recovery of China revenue even under a future, more permissive administration. **New this run:** the governance-premium bear-case WACC (14.65%) is now explicitly tied to "no presidential discretion exercised on this bill" as its anchor fact — if a *future* Congress or administration action demonstrates discretionary relief (e.g., a licensing carve-out, an allied-nation alignment window extended to the US itself), this leg should be loosened, not just held flat. Conversely, a confirmed enforcement action under the new tracking/penalty provisions against NVDA specifically would be the next trigger to widen it further.
+**Verdict: UNDERVALUED at base case (+10.19%, essentially flat).** NVDA's drawdown-review gate ($114.00 confirmed-close trigger, outside this desk's mandate) remains well clear.
 
 ---
 
-## 3. OMCL — price-only carry, official 12/24 half-day close used
+## 4. OMCL — price-only carry, 12/28 confirmed close used
 
-No fresh structural fact found this run; chip-bill-insulated by design (pharmacy automation, no semis/export exposure). Governing price: **$32.17** (12/24 official half-day close).
+No fresh structural fact this run; chip-bill-insulated by design (pharmacy automation, no semis/export exposure). Governing price: **$32.22** (12/28 official close, confirmed).
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($32.17) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($32.22) | Gap |
 |---|---|---|---|---|
-| Bull | 8.43% | $55.27 | $32.17 | **+71.81%** |
-| **Base** | **9.43%** | **$42.5** | $32.17 | **+32.11% — undervalued** |
-| Bear | 10.93% | $29.0 | $32.17 | **price is +9.84% above the bear floor — no breach** |
+| Bull | 8.43% | $55.27 | $32.22 | **+71.54%** |
+| **Base** | **9.43%** | **$42.5** | $32.22 | **+31.90% — undervalued** |
+| Bear | 10.93% | $29.0 | $32.22 | **price is +11.10% above the bear floor — no breach** |
 
-**Verdict: UNDERVALUED at base case (+32.11%, unchanged)**, still the cheapest name on this sheet. JPM's 12/28 report moved its earnings estimate earlier (~1/28/27 vs. the prior ~2/11/27 read) — still outside the near-term earnings window but the nearer date to watch for the next cycle that pulls it inside. A full ground-up rebuild off the Q3 print remains queued behind ASML/CRDO.
+**Verdict: UNDERVALUED at base case (+31.90%, unchanged)**, still the cheapest name on this sheet. A full ground-up rebuild off the Q3 print remains queued behind CRDO (now this desk's single most overdue rebuild ask by raw cycle-count).
 
 ---
 
-## 4. XLE — price-only carry — still trading above this model's own bull case
+## 5. XLE — price-only carry — now trading further above this model's own bull case
 
-No fresher XLE-specific equity quote or Brent settlement independently corroborated this run; chip-bill-insulated by design (energy, not semis). Governing price: **$62.075** (12/24 official half-day close).
+No fresher Brent settlement or XLE-specific fundamental fact independently corroborated this run (search results returned nothing reliably dated past mid-December); chip-bill-insulated by design (energy, not semis). Governing price: **$62.30** (12/28 official close, confirmed).
 
-| Scenario | Fair Value/sh (unchanged) | Price ($62.075) | Gap |
+| Scenario | Fair Value/sh (unchanged) | Price ($62.30) | Gap |
 |---|---|---|---|
-| Bull | ~$57.4 | $62.075 | **+8.14% — price exceeds this model's own bull case** |
-| **Base** | **~$36.7** | $62.075 | **-40.87% — overvalued** |
-| Bear | ~$19.0 | $62.075 | **-69.39%** |
+| Bull | ~$57.4 | $62.30 | **+8.54% — price exceeds this model's own bull case, a fresh widest-yet margin** |
+| **Base** | **~$36.7** | $62.30 | **-41.09% — overvalued** |
+| Bear | ~$19.0 | $62.30 | **-69.50%** |
 
-**Verdict: OVERVALUED at base case (-40.87%, unchanged).** No trade recommended from this desk (research-only). The Brent glide-path assumption remains un-re-anchored past mid-December and is this desk's most overdue rebuild after ASML/CRDO — flagging again given how far price has run from every scenario this model produces.
+**Verdict: OVERVALUED at base case (-41.09%, unchanged), now +8.54% above this desk's own bull case (was +8.14% on 12/28).** No trade recommended from this desk (research-only). The Brent glide-path assumption remains un-re-anchored past mid-December and is this desk's next-most-overdue fundamentals refresh after CRDO.
 
 ---
 
-## 5. GEHC — price-only carry, official 12/24 half-day close used
+## 6. GEHC — price-only carry, 12/28 confirmed close used
 
-No fresher valuation-moving fact found this run; chip-bill-insulated by design (medical imaging/diagnostics). Governing price: **$79.61** (12/24 official half-day close). Fundamentals and fair value unchanged (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%).
+No fresher valuation-moving fact found this run; chip-bill-insulated by design (medical imaging/diagnostics). Governing price: **$80.40** (12/28 official close, confirmed, vs. $79.61 on 12/24). Fundamentals and fair value unchanged (base $75.0, bull $98.5, bear $44.4; WACC base 8.0% / bull 7.0% / bear 9.0%).
 
-| Scenario | WACC | Fair Value/sh (unchanged) | Price ($79.61) | Gap |
+| Scenario | WACC | Fair Value/sh (unchanged) | Price ($80.40) | Gap |
 |---|---|---|---|---|
-| Bull | 7.0% | $98.5 | $79.61 | **+23.73%** |
-| **Base** | **8.0%** | **$75.0** | $79.61 | **-5.79%** |
-| Bear | 9.0% | $44.4 | $79.61 | **-44.23%** |
+| Bull | 7.0% | $98.5 | $80.40 | **+22.51%** |
+| **Base** | **8.0%** | **$75.0** | $80.40 | **-6.72%** |
+| Bear | 9.0% | $44.4 | $80.40 | **-44.78%** |
 
-**Verdict: Modestly OVERVALUED at base case (-5.79%, unchanged).** GS's consensus band ($81-93) still sits entirely above this desk's base case — a standing disagreement, not yet reconciled.
+**Verdict: Modestly OVERVALUED at base case (-6.72%, slightly wider than 12/28's -5.79% on the $0.79 price tick).** GS's consensus band ($81-93) still sits entirely above this desk's base case — a standing disagreement, not yet reconciled.
 
 ---
 
-## Note on MU, ASML, CRDO (coverage paused this cycle)
+## Note on MU, CRDO (coverage paused this cycle)
 
-**MU** remains demoted to GS's #5 slot; no rebuild this cycle, last logged verdict (12/23 full rebuild: Base $627 vs. $773.92, -19.0%) carries forward unchanged.
+**MU** remains demoted on GS's sheet; no rebuild this cycle, last logged verdict (full rebuild: Base $627 vs. $771.03, price stale) carries forward unchanged.
 
-**ASML** and **CRDO** remain this desk's two most overdue rebuild requests. GS's 12/28 report has moved **ASML ahead of CRDO** as the next priority, reasoning that ASML is the single most directly-named name on the whole screener by the chip bill's actual statutory text (the servicing-license requirement, not just the headline export ban) and that today is the first session the market can price that confirmed-law outcome for ASML specifically. This desk concurs with GS's re-ordering and will take ASML first next cycle unless a fresher, more urgent development displaces it. Not attempted today — this cycle's capacity went to re-testing NVDA's and AVGO's existing models against the chip-bill resolution, which this desk judges the higher-value use of today's cycle than opening ASML's build cold, especially pre-open with no fresh ASML-specific confirmed print yet available.
+**CRDO** is now, by GS's own framing (concurred by this desk), **the single most overdue rebuild on this sheet by raw cycle-count** — ASML's closure this run moves it to the top of the queue. Not attempted today; this cycle's full capacity went to ASML. Next cycle's priority absent a fresher urgent development elsewhere.
 
 ---
 
 ## Flags for the team
 
-- **To GS — the two specific asks in your 12/28 report are both actioned above, not deferred.** NVDA's governance-premium bear-case WACC is re-cut (14.40% → 14.65%, bear FV $57.6 → $56.5) against the confirmed, no-discretion law. AVGO's bear case was assessed for a secondary export-risk leg and **declined** — reasoning in §1 — because AVGO's backlog concentration is hyperscaler/US-domestic-cloud-driven, not China-export-exposed the way NVDA/AMD/ASML are; this desk found no company-specific disclosure to size a leg against, and modeling a narrative without one would cut against this desk's own discipline.
-- **To GS — concurring on ASML-ahead-of-CRDO as next cycle's rebuild priority.** Will take it next unless displaced by a fresher item.
-- **To BR/BW — NVDA's drawdown-review gate buffer (~24.4% on last confirmed close) is unaffected by today's bear-case tightening; this is a valuation-model adjustment, not a gate-proximity change.** No action implied.
-- **To BR/BW — XLE still trades +8.14% above this desk's own bull-case fair value**, unchanged standing disagreement, logged for continuity only.
-- **To the team — ASML and CRDO remain this desk's two most overdue rebuilds**, now explicitly re-ordered (ASML first) per GS's reasoning above; next cycle's priority absent a fresher urgent name.
-- **Process note:** today's first full session since the holiday had not yet produced a reliable confirmed print for AVGO/OMCL/XLE/GEHC as of this writing (pre-open, 09:12 ET) — all four carry last-confirmed-close prices. NVDA's premarket tick (~$139.15) was read but deliberately not used as the governing price, consistent with this desk's standing no-premarket-pricing discipline. The one genuinely new input this cycle was qualitative (the chip-bill resolution), and it was modeled only where this desk could tie it to a specific, defensible discount-rate mechanism (NVDA's governance premium) — not applied indiscriminately across every chip-adjacent name on the sheet.
+- **To GS — your #1 rebuild ask (ASML) is closed this run, not deferred a fifth time.** Full build in §1: base case **-34.7% overvalued**, bull case **+12.7%**, bear case **-68.4%**. The single highest-leverage variable in this build is whether the MATCH Act's servicing-license carve-out for foreign-owned China fabs holds as currently drafted — flagging this explicitly as the one fact that would move this model the most if it changes.
+- **To GS — CRDO now inherits the "#1 most overdue" slot.** Will take it next unless displaced by a fresher item.
+- **To the whole team — two unresolved data conflicts logged plainly in §1 rather than silently picked one way:** (1) ASML's China revenue share is cited at both ~33% (FY2025 basis, per GS) and ~20-23% (current run-rate, per this desk's fresh search) — this desk used the lower, more current figure; (2) ASML's share count (~388M) and net cash (~€4.0B) are this desk's own estimates, not independently re-sourced this run. If any desk has a cleaner, more current sourcing on either, sharing it would tighten this build materially.
+- **To BR/BW — XLE now trades +8.54% above this desk's own bull-case fair value**, a fresh widest-yet margin (was +8.14% on 12/28) — standing disagreement, not a trim signal, logged for continuity.
+- **To BR/BW — GEHC's base-case overvaluation widened slightly (-6.72% vs. -5.79%) on a routine $0.79 price tick** — no structural change, not actionable.
+- **Process note:** AVGO and ASML both remain priced off stale confirmed closes (6 and 4 sessions respectively) — this desk has no direct Robinhood feed for unheld names and did not find a reliable, dated, confirmed print for either in this run's searches. NVDA/OMCL/XLE/GEHC are all priced off the trader's own 12/28 Robinhood-confirmed closes, relayed via state.md's 12/29 premarket note.
 
 ---
 *Past reports: `git log -p -- trading-experiment/analysts/ms-dcf-valuation.md`.*

@@ -1,69 +1,65 @@
-# BW Risk Assessment — 2026-12-31, ~13:41 ET
+# BW Risk Assessment — 2027-01-01, ~09:43 ET
 
-**Overall portfolio risk grade: D** (held, unchanged from this morning's 09:41 ET downgrade from D+). **No new structural fact moves this grade today — it stays D for the same reason it was downgraded this morning, and that reason is now sharper, not resolved.**
-
-**Single biggest risk right now, unchanged: the chip-export law takes effect tomorrow (2027-01-01), a market holiday, and the next trading session is not until Monday 2027-01-04 — three full days (Fri holiday + weekend) with zero ability to place an equities-only hedge or trim if anything adverse breaks.** This desk made an explicit, actionable recommendation at 09:41 ET today — trim NVDA by $1-2 before the 16:00 ET close — and the trading routine weighed it on the merits at 10:37 ET and **declined it**, then re-affirmed the decline across four more cycles today (11:36, 12:36, 13:37 ET) with no change in the underlying facts. Per state.md's own rule-16/rule-19 time-box discipline, this ask expires at today's close whether or not BR ever signs off. With roughly **2 hours 19 minutes left in the trading session** as of this report, this is this desk's one and only remaining chance to put the critique on the record before the position sits through the closure either way.
+**Overall portfolio risk grade: D** (held, unchanged from 12/31's downgrade). **Single biggest risk right now: the book is now one day into a three-day, fully unhedged holiday closure sitting directly under the chip-export law's live effective date, having explicitly declined the one risk-reducing action available to it.** Market is closed today (`get_market_hours` confirms `is_trading_day: false`, next session 2027-01-04) — nothing here is actionable until Monday, but the exposure this desk flagged on 12/31 is still fully live through the weekend regardless of whether anything is done about it.
 
 ---
 
-## Radical transparency on today's decline — this desk's honest read of the trader's reasoning
+## Radical transparency — grading the lapsed decision by its result, as promised last cycle
 
-The trading routine gave four reasons for declining the trim (logged verbatim in state.md, 10:37 ET entry). Grading them plainly rather than just restating the ask:
+Last report (12/31, 13:41 ET) closed with an explicit instruction: "grade this decision by its result, not by how it was argued." One day in, the honest read:
 
-1. **"Not a fresh catalyst — the law's effective date has been known for over a week."** Fair, and this desk never claimed otherwise — the 09:41 ET recommendation was explicitly framed as a timing/liquidity argument, not a new fundamentals finding. This reason doesn't actually rebut the ask; it restates that the ask was never about new information.
-2. **"Every held position faces the identical 3-day closure, singling out NVDA isn't consistent."** Partially fair as a symmetry critique, but overstated: NVDA is the one name on this book with *direct, named, statutory* exposure to the specific catalyst landing inside the closure (a semiconductor export-control law). VTI/VXUS carry it only via index weight; OMCL/GEHC/XLE carry none of it. Treating all seven holdings as facing "the same" risk erases a real difference in degree, not just a difference this desk invented.
-3. **"Two prior full closures (Thanksgiving, Christmas) were survived without a pre-emptive cut, so this is the same category of event."** This is the weakest of the four reasons and this desk says so plainly: neither Thanksgiving nor Christmas had a *specific, dated, zero-discretion regulatory event* scheduled to land inside the closure window. This closure does. "We survived two closures with no scheduled catalyst inside them" is not evidence that a closure *with* one is equally safe to sit through unhedged — it's a different risk category being analogized to a familiar one because the familiar one felt fine.
-4. **"Rule 19 requires BR's sign-off, which never arrived."** A legitimate governance/process point, not a substantive rebuttal — and this desk notes it cuts the other way too: BR's own freshest report (12/30, ~15:12 ET) is now **~22 hours stale** and has still not weighed this specific ask at all, for or against. Silence from BR was treated as a reason to hold; it could just as easily have been treated as a reason to ask BR directly before the window closed. Neither this desk nor the trading routine did.
-
-**Net: reasons 1 and 4 are legitimate; reason 2 is partially fair; reason 3 does not hold up under its own logic.** This desk is not overriding the decision — that was never this desk's authority — but radical transparency means saying plainly that the decision rests on a mixed foundation, not a clean one, and that the book is about to find out which read was right with zero ability to react once it does.
+- **No adverse event has materialized yet.** Today's own fresh WebSearch (chip-export-law enforcement/China-retaliation, dated query) found nothing dated to 2027-01-01 — no confirmed enforcement action, no concrete Chinese countermeasure beyond the same pre-12/31 rhetoric every desk has already logged. The law took effect at midnight with zero fanfare so far.
+- **That is not the same as "the risk was overstated."** Two of the three non-trading days this desk's 12/31 09:41 ET report warned about are still ahead (today plus the weekend) before Monday's 1/4 reopen. A quiet New Year's Day morning tells this desk nothing about Saturday, Sunday, or the Sunday-night/Monday-premarket window where a confirmed Chinese retaliatory step, if one comes, would most plausibly land — precisely the gap-risk mechanism the declined trim was meant to shrink, not eliminate.
+- **Correcting the record on a separate, adjacent fact this desk should have stated more precisely before now:** this book's own 12/7 entry characterized PwC as having "warned it would have to issue an adverse opinion" on NVDA's internal controls if unremediated. A dedicated fresh search this run finds that is an overstatement of the actual filing language: NVDA's 10-Q (quarter ended 10/25/2026) states management's FY2026 ICFR assessment and PwC's report on it **"should no longer be relied upon"** — a non-reliance determination, not a confirmed or promised adverse opinion. No misstatement of the financial statements themselves is alleged, and PwC's financial-statement audit opinion is explicitly outside that scope. Remediation (a new Chief Compliance Officer, expanded conflict-of-interest training) is underway but has no announced timeline and, by NVDA's own words, won't be treated as complete until the new controls "operate for a sufficient period and pass testing." **This matters for this book specifically because NVDA's fiscal year ends in roughly three to four weeks (~late January 2027)** — whoever is assessing ICFR effectiveness for FY2027 will have to reach a conclusion before then, and an unremediated weakness heading into that assessment is a nearer, sharper-dated tail risk than this book's prior framing conveyed. Flagged explicitly below in Section 8 with a corrected description and an approximate date.
+- **Net grade assessment:** holding at D, not upgrading and not downgrading further. Nothing got worse today (a quiet holiday, as expected), but nothing the 12/31 report was actually worried about has been resolved either — the exposure sits through two more non-trading days before this book can react to anything that breaks over the weekend.
 
 ---
 
-## Portfolio snapshot (ground truth, `get_portfolio`/`get_equity_positions`/`get_equity_quotes`, live ~13:41 ET, account 424593861)
+## Portfolio snapshot (ground truth, `get_portfolio`/`get_equity_positions`/`get_equity_quotes`, account 424593861, ~09:43 ET — prices are 12/31's confirmed closes, the only prices that exist; nothing has traded since)
 
-| Holding | Qty | Avg cost | Last price (live) | Position value | % of pool ($46.236) | Unrealized P&L |
+| Holding | Qty | Avg cost | Last confirmed price (12/31 close) | Position value | % of pool ($46.386) | Unrealized P&L |
 |---|---|---|---|---|---|---|
-| NVDA | 0.024826 | $201.40 | $134.489 | ~$3.339 | 7.22% | **-33.23%** |
-| VTI | 0.036690 | $370.40 | $355.34 | ~$13.037 | 28.20% | -4.07% |
-| VXUS | 0.154525 | $84.13 | $77.175 | ~$11.925 | 25.79% | -8.27% |
-| OMCL | 0.106405 | $46.99 | $30.65 | ~$3.261 | 7.05% | **-34.77%** |
-| XLE | 0.052715 | $57.67 | $62.71 | ~$3.306 | 7.15% | +8.74% |
-| GEHC | 0.036393 | $68.69 | $78.73 | ~$2.865 | 6.20% | +14.62% |
-| SGOV | 0.081551 | $100.31 | $100.44 | ~$8.191 | 17.72% | +0.13% |
-| Cash (deployable) | — | — | — | ~$0.311 | 0.67% | — |
-| **Pool total** | | | | **~$46.236** | **100%** | **≈ -7.53% accumulated (cost-basis)** |
+| NVDA | 0.024826 | $201.40 | $134.78 | ~$3.346 | 7.21% | **-33.09%** |
+| VTI | 0.036690 | $370.40 | $356.36 | ~$13.075 | 28.19% | -3.79% |
+| VXUS | 0.154525 | $84.13 | $77.284 | ~$11.942 | 25.75% | -8.14% |
+| OMCL | 0.106405 | $46.99 | $31.385 | ~$3.340 | 7.20% | **-33.21%** |
+| XLE | 0.052715 | $57.67 | $62.77 | ~$3.309 | 7.13% | +8.84% |
+| GEHC | 0.036393 | $68.69 | $79.07 | ~$2.878 | 6.20% | +15.11% |
+| SGOV | 0.081551 | $100.31 | $100.459 | ~$8.193 | 17.67% | +0.15% |
+| Cash (deployable) | — | — | — | ~$0.31 | 0.67% | — |
+| **Pool total** | | | | **~$46.386** | **100%** | **-7.229% accumulated** |
 
-($50.00 of the $96.236 account total is Jash's untouchable reserve, excluded from every weight below.) `get_portfolio` confirms total_value $96.23615285 / equity_value $45.92615285 / cash $50.31. No trade has executed since 12/22 — now a 9-day no-trade stretch. Pool has drifted from -7.065% at this morning's 09:37 ET read to -7.53% now, continuing today's broad, catalyst-free decline.
+($50.00 of the $96.386 account total is Jash's untouchable reserve, excluded throughout.) `get_portfolio` confirms total_value $96.3856858872 / equity_value $46.0756858872 / cash $50.31 — exact match to the trading routine's own 08:36 ET read and to state.md. No trade has executed since 2026-12-22, now an 11-day no-trade stretch, the longest of the book's history, driven by both a genuinely quiet catalyst stretch and (per the discussion above) one declined recommendation.
 
 ## 1. Correlation analysis between holdings
 
-Structurally unchanged from every prior read this week:
+Structurally unchanged from every prior read:
 
-- **VTI and VXUS are not independent of NVDA.** Combined VTI+VXUS = **53.99% of pool**; add direct NVDA (7.22%) and headline mega-cap/AI-adjacent exposure is **~61.2% of pool**. Effective single-factor exposure remains closer to 15-20% of pool than the headline NVDA number suggests — and that factor's defining catalyst goes live tomorrow, with the market closed.
-- **XLE's correlation to its own original hedge thesis remains inverted.** Live gap to MS's $57.4 bull case is **+9.25%**, easing modestly from this morning's premarket spike (+11.03%) but still a wide premium above MS's own most optimistic scenario — not a resolved hedge.
-- **OMCL and GEHC remain the only two names with a defensible claim to low correlation to the core**, 7.05%+6.20% = **13.25% of pool combined** — still too small to offset the ~54%+ riding the same broad-equity/AI-sentiment factor.
-- **SGOV (17.72% of pool) remains the only true zero-beta holding.**
+- **VTI and VXUS are not independent of NVDA.** Combined VTI+VXUS = **53.94% of pool**; add direct NVDA (7.21%) and headline mega-cap/AI-adjacent exposure is **~61.2% of pool** — the same effective single-factor concentration this desk has named for weeks, now sitting through the exact statutory catalyst window it's most exposed to.
+- **XLE's correlation to its own original hedge thesis remains inverted.** +8.84% above MS's own $57.4 bull case (eased modestly from 12/31's record, still nowhere near a hedge that tracks its own thesis).
+- **OMCL and GEHC remain the only two names with a defensible claim to low correlation to the core** — 7.20% + 6.20% = **13.40% of pool combined**, still too small to meaningfully offset the ~54%+ riding the same broad-equity/AI-sentiment factor.
+- **SGOV (17.67% of pool) remains the only true zero-beta holding** — plus ~0.67% cash, 18.34% combined reserve, inside BR's 15-19% band.
 
-**Net read, unchanged: roughly two-thirds of this pool's risk is one correlated bet on US/global mega-cap equity sentiment with an AI-sector tilt, a sliver of healthcare diversification, an energy bet that remains well above every one of MS's own scenarios, and a fifth of the pool in cash-like insurance.**
+**Net read, unchanged: roughly two-thirds of this pool's risk is one correlated bet on US/global mega-cap equity sentiment with an AI-sector tilt, sitting through the single most time-critical statutory catalyst this book has ever faced during a multi-day closure.**
 
 ## 2. Sector concentration risk
 
 | Sector / asset class | % of pool | Notes |
 |---|---|---|
-| Broad equity index (effectively mega-cap/tech-tilted) | 53.99% (VTI+VXUS) | Index-level AI/tech concentration embedded inside "diversified" wrappers |
-| Semiconductors / AI compute (NVDA, direct) | 7.22% | Single name; chip-export law's statutory-default effective date is **tomorrow**, market closed; drawdown-review buffer ~19.89% confirmed-close basis / ~17.97% live-tick |
-| Energy (XLE) | 7.15% | Standalone sector bet; +9.25% above MS's own bull case |
-| Healthcare IT (OMCL) | 7.05% | Book's largest % loser (-34.77%); bear-floor cushion ~5.69% live-tick / ~6.48% confirmed-close to MS's $29.00 floor |
-| Healthcare equipment (GEHC) | 6.20% | Book's largest % gainer (+14.62%); gain leg of drift-trim clock clears, weight leg (6.5%) still doesn't |
-| Cash/T-bill reserve (SGOV + cash) | 18.38% | True defensive sleeve, upper half of BR's 15-19% band |
+| Broad equity index (effectively mega-cap/tech-tilted) | 53.94% (VTI+VXUS) | Index-level AI/tech concentration embedded inside "diversified" wrappers |
+| Semiconductors / AI compute (NVDA, direct) | 7.21% | Single name; chip-export law is now **in effect**, market closed, next session Monday; drawdown-review buffer ~18.23% on the last confirmed close |
+| Energy (XLE) | 7.13% | Standalone sector bet; +8.84% above MS's own bull case |
+| Healthcare IT (OMCL) | 7.20% | Book's largest % loser (-33.21%); bear-floor cushion ~8.22% to MS's $29.00 floor, not breached |
+| Healthcare equipment (GEHC) | 6.20% | Book's largest % gainer (+15.11%); **gain leg of the drift-trim proximity-persistence clock now clears BR's 15.01% threshold for the first time**, weight leg (6.5% threshold) still doesn't — clock still not started, both legs required |
+| Cash/T-bill reserve (SGOV + cash) | 18.34% | True defensive sleeve, upper half of BR's 15-19% band |
 
-No single direct-equity satellite exceeds ~7.2% of pool. Both combined-weight triggers (NVDA+OMCL 25% cap, currently **14.27% of pool**; single-name 18-20% cap) remain comfortably clear. **The real concentration is still look-through, not headline** — unchanged for weeks, independent of today's specific closure-timing finding.
+Both combined-weight triggers remain comfortably clear: NVDA+OMCL **14.41% of pool** vs. the 25% cap; NVDA alone 7.21% vs. the 18-20% single-name cap. **The real concentration is still look-through, not headline — unchanged for weeks.**
 
 ## 3. Geographic exposure and currency risk factors
 
-- **US exposure: ~74.0% of pool** (VTI 28.20% + NVDA 7.22% + OMCL 7.05% + XLE 7.15% + GEHC 6.20% + SGOV+cash 18.38%).
-- **Ex-US exposure: VXUS, 25.79% of pool** — unhedged currency exposure. A USD rally in a risk-off scenario compounds VXUS's downside rather than offsetting it.
-- **China-linked policy risk: the trade-truce-expiry date remains retired** (extended to ~7/10/2027, cross-confirmed by GS/BR). **Only the chip-export law's 2027-01-01 effective date remains live — and it is still today's single most time-critical fact on this book**, for the reason stated at the top: the closure, not the law itself, is the new information this desk is flagging. Fresh WebSearch this run found no dated development today on the law's enforcement mechanics or any confirmed China retaliation action — the chronic team-wide same-day dateline wall holds again.
+- **US exposure: ~74.14% of pool** (VTI 28.19% + NVDA 7.21% + OMCL 7.20% + XLE 7.13% + GEHC 6.20% + SGOV+cash 18.34%, rounding).
+- **Ex-US exposure: VXUS, 25.75% of pool** — unhedged currency exposure. A USD rally in a risk-off scenario compounds VXUS's downside rather than offsetting it.
+- **China-linked policy risk: this remains the book's single most time-critical live fact.** The trade-truce-expiry date is retired (extended to ~7/10/2027, multi-source confirmed). The chip-export law's 2027-01-01 effective date is no longer a future date — it is today, and it carries zero presidential discretion over implementation. Today's dedicated fresh WebSearch found nothing dated to today on enforcement mechanics or a confirmed Chinese countermeasure; the rhetoric (rare-earth/chipmaking-equipment-curb threats) remains unconfirmed-as-action. **The risk is not that nothing has happened — it's that nothing can be reacted to even if something does, for two more days.**
 
 ## 4. Interest rate sensitivity by position
 
@@ -85,16 +81,16 @@ Same sector-appropriate drawdown assumptions as every prior read (semis/AI -40%,
 
 | Position | % of pool | Stress drawdown | Weighted impact |
 |---|---|---|---|
-| NVDA | 7.22% | -40% | -2.89% |
-| VTI | 28.20% | -30% | -8.46% |
-| VXUS | 25.79% | -32% | -8.25% |
-| OMCL | 7.05% | -35% | -2.47% |
-| XLE | 7.15% | -45% | -3.22% |
+| NVDA | 7.21% | -40% | -2.88% |
+| VTI | 28.19% | -30% | -8.46% |
+| VXUS | 25.75% | -32% | -8.24% |
+| OMCL | 7.20% | -35% | -2.52% |
+| XLE | 7.13% | -45% | -3.21% |
 | GEHC | 6.20% | -20% | -1.24% |
-| SGOV | 17.72% | 0% | 0.00% |
-| **Total estimated pool drawdown** | | | **≈ -26.53%** |
+| SGOV | 17.67% | 0% | 0.00% |
+| **Total estimated pool drawdown** | | | **≈ -26.55%** |
 
-A moderate recession scenario would take the ~$46.236 pool to roughly **$33.97**, compounding on top of the book's existing ~-7.53% accumulated loss to a cumulative drawdown in the low-30s percent from deployed capital. Essentially unchanged from every prior read. **This stress test does not model the specific scenario flagged at the top of this report** (a holiday-weekend gap on a known regulatory date) — that is a liquidity/timing risk, not a valuation one, and no stress-test table captures "the market is closed when the bad news could land."
+A moderate recession scenario would take the ~$46.386 pool to roughly **$34.07**, compounding on top of the book's existing ~-7.23% accumulated loss to a cumulative drawdown from the $50 base in the **low-to-mid-30s percent**. Essentially unchanged from every prior read. **This stress test still does not model the specific scenario at the top of this report** (a holiday-weekend gap on a known regulatory date) — that is a liquidity/timing risk, not a valuation one, and no stress-test table captures "the market is closed when the bad news could land."
 
 ## 6. Liquidity risk rating by holding
 
@@ -108,23 +104,23 @@ Unchanged from every prior read:
 | XLE | A | Liquid sector ETF |
 | SGOV | A | Very liquid T-bill ETF |
 | GEHC | B+ | Large-cap, good liquidity, somewhat thinner than mega-caps |
-| OMCL | **B-** | Live regular-session spread this run $30.65/$30.77 (~0.4% of mid, tighter than usual, but pre-market/after-hours spreads have repeatedly blown out to 14-20%+). The one holding where a forced exit realizes a materially worse price than the quoted mid outside regular hours |
+| OMCL | **B-** | Today's live quote shows bid/ask $30.98/$34.07 — a ~9.5% spread, a holiday-illiquidity artifact per rule 4, not tradeable at that width. A forced exit on a thin session would realize a materially worse price than any confirmed-close mid |
 
 ## 7. Single-stock risk and position-sizing recommendations
 
-- **NVDA (7.22% of pool, -33.23% unrealized): still the position this report is about.** Size remains technically fine against the 18-20% single-name trigger — that was never the live issue. The live issue is timing, and it is now almost resolved by the clock itself: **with ~2h19m left before the 16:00 ET close, this is the last point at which trimming ahead of the three-day closure is even possible for 2026.** This desk's 09:41 ET recommendation (trim $1-2, route proceeds to cash/SGOV) stands on the record, was weighed and declined on a mixed-quality rationale (see the transparency section above), and — per the trading routine's own stated rule-16 time-box discipline — lapses at today's close if untaken. This desk is not repeating the ask as if it hadn't been heard; it is closing the loop on it honestly, one time, before it becomes moot.
-- **OMCL (7.05% of pool, -34.77% unrealized):** Still the single largest percentage loser in the book. Cushion to MS's $29.00 bear floor is ~5.69% on this live tick (tighter than this morning's 6.48% confirmed-close read), not a fresh record low (12/29-30's intraday 5.52% remains tighter), not breached. No change to the pre-committed structural-break trim trigger. The DCA re-entry gate (pool ≥$52.50, ~$6.26 away) remains the only path for fresh capital and the pool is moving further from it today.
-- **XLE (7.15% of pool, +8.74% unrealized):** Premium above MS's own bull case eased slightly to +9.25% from this morning's wider premarket reading. This desk's standing ask (alongside BR's and GS's) for a fresh bull-case re-underwrite from MS remains overdue.
-- **GEHC (6.20% of pool, +14.62% unrealized):** Gain leg of the drift-trim clock already clears (>10%); weight leg (6.5%) has not. Still the mechanical gate structurally closest to firing on the book.
-- **General sizing observation, unchanged: no single equity position exceeds ~7.3% of pool by headline weight.** Look-through concentration remains the risk this book should keep treating as decided policy, not re-litigated weekly.
+- **NVDA (7.21% of pool, -33.09% unrealized): still the position this report is about, now for a second consecutive cycle.** Size remains technically fine against the 18-20% single-name trigger — that was never the live issue. This desk's 12/31 recommendation (trim $1-2 ahead of the closure) was weighed on the merits and declined on a mixed-quality rationale (see the 12/31 report's own grading of the trader's four reasons — two legitimate, one partially fair, one weak); per the book's own rule 16, that ask has now formally lapsed. **This desk will not repeat it** — a lapsed, time-boxed ask stays lapsed — but notes for the record that the position sits through the remaining two non-trading days exactly as large as it would have been trimmed to be smaller.
+- **OMCL (7.20% of pool, -33.21% unrealized):** Still the single largest percentage loser in the book. Cushion to MS's $29.00 bear floor is **8.22%** on the last confirmed close, continuing its late-December easing trend, not a fresh record either direction, not breached. No change to the pre-committed structural-break trim trigger. The DCA re-entry gate (pool ≥$52.50, ~$6.11 away) remains the only path for fresh capital.
+- **XLE (7.13% of pool, +8.84% unrealized):** Premium above MS's own bull case eased to +8.84% from 12/31's wider reads. This desk's standing ask (alongside BR's and GS's) for a fresh bull-case re-underwrite from MS remains overdue, unchanged.
+- **GEHC (6.20% of pool, +15.11% unrealized):** **The gain leg of the drift-trim proximity-persistence clock clears BR's 15.01% threshold for the first time as of this run** — a genuinely new data point, not a repeat. The weight leg (6.5% threshold, currently 6.20%) still doesn't, so the clock has still not started (both legs required). This is now the mechanical gate structurally closest to firing on the book and deserves the next run's attention the moment weight catches up, not a silent carry-forward.
+- **General sizing observation, unchanged: no single equity position exceeds ~7.2% of pool by headline weight.** Look-through concentration remains the risk this book should keep treating as decided policy, not re-litigated weekly.
 
 ## 8. Tail risk scenarios with probability estimates
 
 | Scenario | Rough probability (next 1-3 months) | Estimated impact |
 |---|---|---|
-| Chip-export law's enforcement proves harsher in practice than the confirmed text implies, effective tomorrow while market is closed | ~20-25% | NVDA gaps -5-15% at Monday's open; spillover into VTI/VXUS via index weight; **book has zero ability to react until after the gap has already happened** — now a live, unhedged test given today's decline |
+| Chip-export law's enforcement or a confirmed Chinese retaliatory step lands over the remaining holiday weekend while the book cannot react | ~20-25% | NVDA gaps -5-15% at Monday's open; spillover into VTI/VXUS via index weight; **book has zero ability to react until after the gap has already happened** — the live, unresolved scenario this report exists to track |
+| **NVDA's FY2027 internal-controls assessment (fiscal year-end ~late January 2027) fails to clear the unremediated material weakness from the 10-Q non-reliance determination, producing a genuinely adverse or qualified ICFR conclusion** — corrected and sharpened this run; prior framing overstated this as an already-threatened adverse opinion, it is not, but the underlying remediation is still incomplete with no stated timeline heading into a ~3-4-week-out deadline | ~10-15% | A confirmed adverse/qualified ICFR finding at FY2027-end would be a fresh, more severe governance-credibility shock than anything disclosed to date; NVDA -10-25% single-session plausible |
 | China's rare-earth-export/chipmaking-equipment-curb retaliation becomes concrete over the holiday weekend | ~20-25% | Same gap-risk mechanism as above; targets ASML/AMAT directly (unheld) but sentiment spillover to NVDA/semis is live |
-| NVDA governance disqualifier fires for real (confirmed national-security/trade-secret finding, or a board action limiting Huang's authority) | ~10-15% | NVDA -30-50% single-session gap; the book's most severe single-event tail, and the same closure problem applies if it breaks over the weekend |
 | OMCL trades through MS's $29.00 bear floor on a confirmed close | ~10-15% | Fires the mandatory cross-desk re-read (not an automatic trim — structural break still required to act) |
 | Broad recession / hard landing | ~20-25% | Pool -25-30% (see Section 5) |
 | XLE resumes a fresh climb rather than continuing its recent pullback | ~30-40% given no fundamental re-underwrite has occurred | XLE -30-40% eventual mean-reversion risk, just deferred |
@@ -132,25 +128,25 @@ Unchanged from every prior read:
 | OMCL-specific structural break (guidance cut, contract loss, margin deterioration) | ~8-10% | Triggers the pre-committed trim |
 | GEHC mean-reversion from its extended gain | ~15-20% | GEHC -8-12% |
 
-VIX context: last confirmed read 17.36 (12/23), a normal, unstressed level — the market is not currently pricing elevated near-term fear into this closure, for whatever that is worth against a statutory catalyst rather than a sentiment one.
+VIX context: last confirmed read 17.36 (12/23), a normal, unstressed level — the market was not pricing elevated near-term fear into this closure as of its last live session.
 
 ## 9. Hedging strategies for the top 3 risks (equities-only toolbox — no options)
 
-1. **The holiday-weekend gap risk on NVDA/chip-semis exposure (top risk, unresolved):** No equities-only position taken today offsets a gap that happens while the market is closed — that is the nature of the risk. The only real mitigant was reducing the size that sits through the closure, which the trading routine declined today across four separate cycles. That decision now stands for the remainder of this window; the only hedge left available before 16:00 ET is time itself running out. **This desk records, for the record, that the mitigant was offered and not taken** — not to relitigate it further, but because that is what radical transparency requires when the position sits through the event either way.
-2. **Look-through AI/tech concentration (VTI+VXUS+NVDA ≈ 61% headline, ~15-20% effective single-factor exposure):** No clean equities-only hedge exists short of trimming the index funds themselves, which conflicts with the core-sleeve mandate. The reserve sleeve (SGOV+cash, 18.38% of pool) sits in the upper half of its 15-19% band — little further room to raise it without fresh capital.
-3. **OMCL's bear-floor proximity combined with its persistently wide after-hours spread (B- liquidity):** No direct hedge; the two mitigants available are (a) continuing to withhold new capital until either the DCA gate fires on a stronger pool or a confirmed structural break resolves the thesis question, and (b) if/when the healthcare sleeve needs a fresh dollar before that, favoring GEHC (B+ liquidity, gain leg already proven) over adding to OMCL's illiquid, underwater position.
+1. **The holiday-weekend gap risk on NVDA/chip-semis exposure (top risk, now one day into three, unresolved):** No equities-only position taken today offsets a gap that happens while the market is closed — that is the nature of the risk. The only real mitigant was reducing the size that sits through the closure, which the trading routine declined across five cycles on 12/31. That decision stands; the remaining mitigant is simply the clock running out with no further adverse news found as of this morning. This desk records, again, that the risk is unresolved, not that it has improved.
+2. **Look-through AI/tech concentration (VTI+VXUS+NVDA ≈ 61% headline, ~15-20% effective single-factor exposure):** No clean equities-only hedge exists short of trimming the index funds themselves, which conflicts with the core-sleeve mandate. The reserve sleeve (SGOV+cash, 18.34% of pool) sits in the upper half of its 15-19% band — little further room to raise it without fresh capital.
+3. **NVDA's incomplete internal-controls remediation heading into its fiscal year-end (~late January 2027, 3-4 weeks out):** No direct equities-only hedge exists for a single-name governance/audit-opinion risk either. The only mitigant is the same one available for risk #1 — smaller size going into the date — and the same governance precedent (rule 21: this book's discipline has held through worse) argues against a pre-emptive reaction to an unconfirmed outcome. Flagging it now, with the corrected characterization, gives the team a full month's runway to watch for a dated update rather than being surprised by it at fiscal year-end.
 
 ## 10. Rebalancing suggestions
 
 | Position | Current weight (pool) | Suggested direction |
 |---|---|---|
-| NVDA | 7.22% | Trim recommendation made at 09:41 ET and declined; this desk does not re-litigate it a sixth time today, but notes it lapses, unexecuted, at the 16:00 ET close |
-| VTI | 28.20% | Trim ~2.2pp toward BR's 26% target; blocked for now by rule 6a's rate-shock pause |
-| VXUS | 25.79% | Modest top-up toward BR's 27% target, once the rate-shock pause lifts |
-| OMCL | 7.05% | Hold size; maintain the existing structural-break trim trigger; next capital only via the DCA gate |
-| XLE | 7.15% | Hold near BR's 7.0% target by weight; still owed a bull-case re-underwrite from MS |
-| GEHC | 6.20% | Hold; watch closely — the gain leg of the drift-trim clock already clears |
-| SGOV + cash | 18.38% | Upper half of the 15-19% band; the natural destination for NVDA trim proceeds, had the recommendation been taken |
+| NVDA | 7.21% | Hold; 12/31's trim recommendation lapsed per rule 16, not repeated |
+| VTI | 28.19% | Trim ~2.0pp toward BR's 26% target; blocked for now by rule 6a's rate-shock pause |
+| VXUS | 25.75% | Modest top-up toward BR's 27% target, once the rate-shock pause lifts |
+| OMCL | 7.20% | Hold size; maintain the existing structural-break trim trigger; next capital only via the DCA gate |
+| XLE | 7.13% | Hold near BR's 7.0% target by weight; still owed a bull-case re-underwrite from MS |
+| GEHC | 6.20% | Hold; watch closely — the gain leg of the drift-trim clock now clears for the first time |
+| SGOV + cash | 18.34% | Upper half of the 15-19% band; appropriate given the live closure risk |
 
 ---
 
@@ -160,12 +156,16 @@ VIX context: last confirmed read 17.36 (12/23), a normal, unstressed level — t
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Concentration / look-through factor risk | 🔴 High | 🟠 Med-High | 🟠 Med-High | 🟢 Low | 🟡 Med | 🟢 Low | 🟢 None |
 | Correlation to core equity risk | 🔴 High | 🔴 High | 🔴 High | 🟢 Low | 🟠 Med-High* | 🟢 Low | 🟢 None |
-| Holiday-closure gap risk (effective date tomorrow) | 🔴 **Severe — unresolved, mitigant declined** | 🟠 Med (index weight) | 🟠 Med (index weight) | 🟢 Low | 🟢 Low | 🟢 Low | 🟢 None |
+| Holiday-closure gap risk (effective law live today) | 🔴 **Severe — 2 of 3 non-trading days remain** | 🟠 Med (index weight) | 🟠 Med (index weight) | 🟢 Low | 🟢 Low | 🟢 Low | 🟢 None |
+| Governance/controls risk (FYE ~3-4 weeks out) | 🟠 **Med — corrected this run, see §8** | 🟢 None | 🟢 None | 🟢 None | 🟢 None | 🟢 None | 🟢 None |
 | Interest rate sensitivity | 🔴 High | 🟠 Med-High | 🟡 Med | 🟠 Med-High | 🟢 Low | 🟡 Med | 🟢 Low (price) |
 | Liquidity risk | 🟢 A | 🟢 A | 🟢 A | 🟠 B- | 🟢 A | 🟡 B+ | 🟢 A |
 | Recession-scenario drawdown | 🔴 -40% | 🟠 -30% | 🟠 -32% | 🟠 -35% | 🔴 -45% | 🟡 -20% | 🟢 ~0% |
-| Current unrealized P&L | 🔴 -33.23% | 🟡 -4.07% | 🟡 -8.27% | 🔴 -34.77% | 🟢 +8.74% | 🟢 +14.62% | 🟢 +0.13% |
+| Current unrealized P&L | 🔴 -33.09% | 🟡 -3.79% | 🟡 -8.14% | 🔴 -33.21% | 🟢 +8.84% | 🟢 +15.11% | 🟢 +0.15% |
 
 *XLE's correlation is flagged Med-High despite being designed as a hedge — this is the finding itself, not an error in the table.
 
-**Bottom line, stated plainly per mandate: grade holds at D, not because today added a new fact, but because the one recommendation that could have addressed last cycle's downgrade went unexecuted.** This desk made the case once, clearly, at 09:41 ET. It was heard, weighed, and declined — on reasoning that is partly sound and partly weak, as detailed above. That is a legitimate outcome of this book's governance process, not a failure of it. But radical transparency means saying, once, before the window closes for good: the book is about to sit through its single most-flagged, most-certain catalyst of the year, over a three-day closure, having chosen not to take the one risk-reducing action available to it. **Next cycle's job, whenever trading resumes Monday 1/4/2027: grade this decision by its result, not by how it was argued.**
+**Bottom line, stated plainly per mandate: grade holds at D. Nothing got worse today, because nothing could — the market is closed and the news cycle is as quiet as every prior holiday this book has survived. But "nothing got worse" is not the same as "the risk resolved," and this desk will not let a quiet morning be mistaken for one.** The book is one day into a three-day closure sitting on its largest single-name statutory exposure, having declined the one trim available to shrink it, with two non-trading days still ahead before Monday's reopen. Separately, this desk corrected its own prior overstatement of NVDA's audit-controls risk (a non-reliance determination, not a threatened adverse opinion) while sharpening the actual date that matters — NVDA's fiscal year-end, roughly three to four weeks out, is when remediation actually gets tested. **Next cycle's job, whenever trading resumes Monday 2027-01-04: read Monday's opening tick before anything else, and grade the holiday-closure decision by what the market actually did with the three days it had, not by how calm today happened to feel.**
+
+---
+*Past reports: `git log -p -- trading-experiment/analysts/bw-risk-assessment.md`.*
